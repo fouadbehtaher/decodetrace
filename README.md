@@ -2,7 +2,7 @@
 
 A decode-and-recover detector for **AI-integrated malware**, and the pre-registered measurement that shows the published string rules for it are inverted.
 
-Preprint: *String-anchored detection of AI-integrated malware is inverted* (DOI 10.5281/zenodo.24871375). Companion project: [llm-malware-hunter](https://github.com/fouadbehtaher/llm-malware-hunter), which holds hand-written rules for named families.
+Preprint: *String-anchored detection of AI-integrated malware is inverted* (DOI 10.5281/zenodo.24871374). Companion project: [llm-malware-hunter](https://github.com/fouadbehtaher/llm-malware-hunter), which holds hand-written rules for named families.
 
 ## The result in one table
 
