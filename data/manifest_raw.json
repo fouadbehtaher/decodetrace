@@ -1,0 +1,423 @@
+{
+ "queries": {
+  "signatures": {
+   "PromptLock": {
+    "status": "ok",
+    "count": 7
+   },
+   "PromptSpy": {
+    "status": "ok",
+    "count": 6
+   },
+   "LAMEHUG": {
+    "status": "no_results",
+    "count": 0
+   },
+   "PROMPTFLUX": {
+    "status": "no_results",
+    "count": 0
+   },
+   "HONESTCUE": {
+    "status": "no_results",
+    "count": 0
+   },
+   "QuietVault": {
+    "status": "no_results",
+    "count": 0
+   },
+   "FRUITSHELL": {
+    "status": "no_results",
+    "count": 0
+   },
+   "CLOSEDQUORUM": {
+    "status": "ok",
+    "count": 6
+   },
+   "MANTLEMAZE": {
+    "status": "no_results",
+    "count": 0
+   }
+  },
+  "tags": {
+   "llm": {
+    "status": "ok",
+    "count": 1
+   },
+   "ai": {
+    "status": "ok",
+    "count": 6
+   },
+   "ollama": {
+    "status": "ok",
+    "count": 1
+   },
+   "openai": {
+    "status": "no_results",
+    "count": 0
+   },
+   "gemini": {
+    "status": "no_results",
+    "count": 0
+   },
+   "claude": {
+    "status": "no_results",
+    "count": 0
+   }
+  }
+ },
+ "samples": {
+  "b43e7d481c4fdc9217e17908f3a4efa351a1dab867ca902883205fe7d1aab5e7": {
+   "sha256_hash": "b43e7d481c4fdc9217e17908f3a4efa351a1dab867ca902883205fe7d1aab5e7",
+   "file_name": "b43e7d481c4fdc9217e17908f3a4efa351a1dab867ca902883205fe7d1aab5e7",
+   "file_type": "elf",
+   "signature": "PromptLock",
+   "first_seen": "2025-08-29 07:33:14",
+   "tags": [
+    "elf",
+    "PromptLock"
+   ],
+   "reporter": "JAMESWT_WT"
+  },
+  "1612ab799df51a7f1169d3f47ea129356b42c8ad81286d05b0256f80c17d4089": {
+   "sha256_hash": "1612ab799df51a7f1169d3f47ea129356b42c8ad81286d05b0256f80c17d4089",
+   "file_name": "1612ab799df51a7f1169d3f47ea129356b42c8ad81286d05b0256f80c17d4089",
+   "file_type": "elf",
+   "signature": "PromptLock",
+   "first_seen": "2025-08-29 07:31:55",
+   "tags": [
+    "elf",
+    "PromptLock"
+   ],
+   "reporter": "JAMESWT_WT"
+  },
+  "09bf891b7b35b2081d3ebca8de715da07a70151227ab55aec1da26eb769c006f": {
+   "sha256_hash": "09bf891b7b35b2081d3ebca8de715da07a70151227ab55aec1da26eb769c006f",
+   "file_name": "09bf891b7b35b2081d3ebca8de715da07a70151227ab55aec1da26eb769c006f",
+   "file_type": "elf",
+   "signature": "PromptLock",
+   "first_seen": "2025-08-29 07:29:45",
+   "tags": [
+    "elf",
+    "PromptLock"
+   ],
+   "reporter": "JAMESWT_WT"
+  },
+  "7bbb06479a2e554e450beb2875ea19237068aa1055a4d56215f4e9a2317f8ce6": {
+   "sha256_hash": "7bbb06479a2e554e450beb2875ea19237068aa1055a4d56215f4e9a2317f8ce6",
+   "file_name": "PromptLock (2)",
+   "file_type": "exe",
+   "signature": "PromptLock",
+   "first_seen": "2025-08-29 07:26:58",
+   "tags": [
+    "exe",
+    "PromptLock"
+   ],
+   "reporter": "JAMESWT_WT"
+  },
+  "e24fe0dd0bf8d3943d9c4282f172746af6b0787539b371e6626bdb86605ccd70": {
+   "sha256_hash": "e24fe0dd0bf8d3943d9c4282f172746af6b0787539b371e6626bdb86605ccd70",
+   "file_name": "PromptLock",
+   "file_type": "exe",
+   "signature": "PromptLock",
+   "first_seen": "2025-08-29 07:26:15",
+   "tags": [
+    "exe",
+    "PromptLock"
+   ],
+   "reporter": "JAMESWT_WT"
+  },
+  "1458b6dc98a878f237bfb3c3f354ea6e12d76e340cefe55d6a1c9c7eb64c9aee": {
+   "sha256_hash": "1458b6dc98a878f237bfb3c3f354ea6e12d76e340cefe55d6a1c9c7eb64c9aee",
+   "file_name": "1458b6dc98a878f237bfb3c3f354ea6e12d76e340cefe55d6a1c9c7eb64c9aee",
+   "file_type": "exe",
+   "signature": "PromptLock",
+   "first_seen": "2025-08-27 09:28:10",
+   "tags": [
+    "exe",
+    "PromptLock"
+   ],
+   "reporter": "JAMESWT_WT"
+  },
+  "2755e1ec1e4c3c0cd94ebe43bd66391f05282b6020b2177ee3b939fdd33216f6": {
+   "sha256_hash": "2755e1ec1e4c3c0cd94ebe43bd66391f05282b6020b2177ee3b939fdd33216f6",
+   "file_name": "2755e1ec1e4c3c0cd94ebe43bd66391f05282b6020b2177ee3b939fdd33216f6",
+   "file_type": "elf",
+   "signature": "PromptLock",
+   "first_seen": "2025-08-27 09:27:59",
+   "tags": [
+    "elf",
+    "PromptLock",
+    "Ransomware"
+   ],
+   "reporter": "JAMESWT_WT"
+  },
+  "d076268a34eb62ba17aaf3cfb244998bd3a1a9a4c1ca98d21944d94da30f42a8": {
+   "sha256_hash": "d076268a34eb62ba17aaf3cfb244998bd3a1a9a4c1ca98d21944d94da30f42a8",
+   "file_name": "mgappm-1.apk",
+   "file_type": "apk",
+   "signature": "PromptSpy",
+   "first_seen": "2026-02-19 12:24:12",
+   "tags": [
+    "apk",
+    "PromptSpy"
+   ],
+   "reporter": "smica83"
+  },
+  "468eed1131e4b562ae32ff2734d9feb37c9b8e2097df05431867279614c8502a": {
+   "sha256_hash": "468eed1131e4b562ae32ff2734d9feb37c9b8e2097df05431867279614c8502a",
+   "file_name": "mgappc-1.apk",
+   "file_type": "apk",
+   "signature": "PromptSpy",
+   "first_seen": "2026-02-19 12:22:44",
+   "tags": [
+    "apk",
+    "PromptSpy"
+   ],
+   "reporter": "smica83"
+  },
+  "db7a1c352c7d1ac75e0ba31b71cf4b0e3304a22b8d0d636fa80b5d5095be1e00": {
+   "sha256_hash": "db7a1c352c7d1ac75e0ba31b71cf4b0e3304a22b8d0d636fa80b5d5095be1e00",
+   "file_name": "app-release.apk",
+   "file_type": "apk",
+   "signature": "PromptSpy",
+   "first_seen": "2026-02-19 12:17:30",
+   "tags": [
+    "apk",
+    "PromptSpy"
+   ],
+   "reporter": "smica83"
+  },
+  "4ee3b09dd9a787ebbb02a637f8af192a7e91d4b7af1515d8e5c21e1233f0f1c7": {
+   "sha256_hash": "4ee3b09dd9a787ebbb02a637f8af192a7e91d4b7af1515d8e5c21e1233f0f1c7",
+   "file_name": "mgapp.apk",
+   "file_type": "apk",
+   "signature": "PromptSpy",
+   "first_seen": "2026-02-19 12:13:41",
+   "tags": [
+    "apk",
+    "PromptSpy"
+   ],
+   "reporter": "smica83"
+  },
+  "b420b96e0d76702f51ba0e3364da881aaf766e00538059e58fec6b7676a68e6c": {
+   "sha256_hash": "b420b96e0d76702f51ba0e3364da881aaf766e00538059e58fec6b7676a68e6c",
+   "file_name": "nlll4.un7o6.q38l5.apk",
+   "file_type": "apk",
+   "signature": "PromptSpy",
+   "first_seen": "2026-02-19 12:12:04",
+   "tags": [
+    "apk",
+    "PromptSpy"
+   ],
+   "reporter": "smica83"
+  },
+  "11f5c91d24c9d1eee16dacacfb9160e299544c1a854af92f79daf88364cea0b6": {
+   "sha256_hash": "11f5c91d24c9d1eee16dacacfb9160e299544c1a854af92f79daf88364cea0b6",
+   "file_name": "app-release (2).apk",
+   "file_type": "apk",
+   "signature": "PromptSpy",
+   "first_seen": "2026-02-19 12:10:29",
+   "tags": [
+    "apk",
+    "PromptSpy"
+   ],
+   "reporter": "smica83"
+  },
+  "5191cf625dfc209a347f137b50aea199e82040fd5ee9086fb3e2de73c133f3cb": {
+   "sha256_hash": "5191cf625dfc209a347f137b50aea199e82040fd5ee9086fb3e2de73c133f3cb",
+   "file_name": "gohno-static.exe",
+   "file_type": "exe",
+   "signature": "CLOSEDQUORUM",
+   "first_seen": "2026-09-23 13:57:28",
+   "tags": [
+    "CLOSEDQUORUM",
+    "exe"
+   ],
+   "reporter": "smica83"
+  },
+  "eddbd0ecf7195d38fefae5b9d393abfa79e6f3f94bde19308ecef130a05a42e5": {
+   "sha256_hash": "eddbd0ecf7195d38fefae5b9d393abfa79e6f3f94bde19308ecef130a05a42e5",
+   "file_name": "gohno.exe",
+   "file_type": "exe",
+   "signature": "CLOSEDQUORUM",
+   "first_seen": "2026-09-23 13:57:02",
+   "tags": [
+    "CLOSEDQUORUM",
+    "exe"
+   ],
+   "reporter": "smica83"
+  },
+  "f5f1f8c3e7b883793800ab6ccf21b3e60bd0730f300b4595fe74a33adc17a63c": {
+   "sha256_hash": "f5f1f8c3e7b883793800ab6ccf21b3e60bd0730f300b4595fe74a33adc17a63c",
+   "file_name": "gohno-final.exe",
+   "file_type": "exe",
+   "signature": "CLOSEDQUORUM",
+   "first_seen": "2026-09-23 13:54:42",
+   "tags": [
+    "CLOSEDQUORUM",
+    "exe"
+   ],
+   "reporter": "smica83"
+  },
+  "c13cea04f598e2b0c248d603a6e31bd13aabb64d8149c1b6a77b64e0b983a86f": {
+   "sha256_hash": "c13cea04f598e2b0c248d603a6e31bd13aabb64d8149c1b6a77b64e0b983a86f",
+   "file_name": "gohno-static.exe",
+   "file_type": "exe",
+   "signature": "CLOSEDQUORUM",
+   "first_seen": "2026-09-23 13:52:44",
+   "tags": [
+    "CLOSEDQUORUM",
+    "exe"
+   ],
+   "reporter": "smica83"
+  },
+  "c4dc171f2513fcaf9d5ecc815a94aee4063b213ab380f80bd3ac422dee5205a7": {
+   "sha256_hash": "c4dc171f2513fcaf9d5ecc815a94aee4063b213ab380f80bd3ac422dee5205a7",
+   "file_name": "earlyburb.exe",
+   "file_type": "exe",
+   "signature": "CLOSEDQUORUM",
+   "first_seen": "2026-09-23 13:51:11",
+   "tags": [
+    "CLOSEDQUORUM",
+    "exe"
+   ],
+   "reporter": "smica83"
+  },
+  "250d4fa37488af9b025333fa17705573d721467b203765bc360890b4f5a90cd7": {
+   "sha256_hash": "250d4fa37488af9b025333fa17705573d721467b203765bc360890b4f5a90cd7",
+   "file_name": "balzak.exe",
+   "file_type": "exe",
+   "signature": "CLOSEDQUORUM",
+   "first_seen": "2026-09-23 11:31:05",
+   "tags": [
+    "CLOSEDQUORUM",
+    "exe"
+   ],
+   "reporter": "smica83"
+  },
+  "f64dbd93cb5032a2c89cfaf324340349ba4bd4b0aeb0325d4786874667100260": {
+   "sha256_hash": "f64dbd93cb5032a2c89cfaf324340349ba4bd4b0aeb0325d4786874667100260",
+   "file_name": "js_windows_executor.exe",
+   "file_type": "exe",
+   "signature": null,
+   "first_seen": "2025-08-29 03:09:21",
+   "tags": [
+    "backdoor",
+    "exe",
+    "HTTP C2",
+    "LLM",
+    "Plaintext C2",
+    "RAT",
+    "trojan"
+   ],
+   "reporter": "Ryingo"
+  },
+  "7ff6182372551125a2434591a6760b253f2480bce0198f80809deb98b56a6339": {
+   "sha256_hash": "7ff6182372551125a2434591a6760b253f2480bce0198f80809deb98b56a6339",
+   "file_name": "Luno.apk",
+   "file_type": "apk",
+   "signature": null,
+   "first_seen": "2025-06-30 18:54:13",
+   "tags": [
+    "ai",
+    "android",
+    "apk",
+    "chinese",
+    "malware",
+    "signed"
+   ],
+   "reporter": "mohit"
+  },
+  "67bfeff206d078ea46106d590dfe1aedf62656f82c49b18478d4bc74a1bb335c": {
+   "sha256_hash": "67bfeff206d078ea46106d590dfe1aedf62656f82c49b18478d4bc74a1bb335c",
+   "file_name": "kbc.apk",
+   "file_type": "apk",
+   "signature": null,
+   "first_seen": "2025-06-30 18:10:29",
+   "tags": [
+    "ai",
+    "android",
+    "apk",
+    "chinese",
+    "KBC",
+    "malware",
+    "signed"
+   ],
+   "reporter": "mohit"
+  },
+  "9b93951c9ace3818aa1fdd593d7c7be2a23a1fd5647dc1906f6ab57b90d76493": {
+   "sha256_hash": "9b93951c9ace3818aa1fdd593d7c7be2a23a1fd5647dc1906f6ab57b90d76493",
+   "file_name": "swt.apk",
+   "file_type": "apk",
+   "signature": null,
+   "first_seen": "2025-06-30 18:07:52",
+   "tags": [
+    "ai",
+    "android",
+    "apk",
+    "chinese",
+    "malware",
+    "Shopping Mall",
+    "signed"
+   ],
+   "reporter": "mohit"
+  },
+  "ec836e7293b021497cb065a6e5410442402c8d13074beac81629f31dd8e15290": {
+   "sha256_hash": "ec836e7293b021497cb065a6e5410442402c8d13074beac81629f31dd8e15290",
+   "file_name": "vvv.exe",
+   "file_type": "exe",
+   "signature": null,
+   "first_seen": "2025-06-16 20:43:59",
+   "tags": [
+    "ai",
+    "cpp",
+    "exe",
+    "skid"
+   ],
+   "reporter": "AntiSkidding"
+  },
+  "39a5d10c83bcf30e0d187be60db8792d589d3e8ca4bda2754660914032be744b": {
+   "sha256_hash": "39a5d10c83bcf30e0d187be60db8792d589d3e8ca4bda2754660914032be744b",
+   "file_name": "Alli_Ai_app_stable_vers_107_2_setup_proVer.exe",
+   "file_type": "exe",
+   "signature": "NetSupport",
+   "first_seen": "2025-05-12 23:15:32",
+   "tags": [
+    "ai",
+    "ai tool",
+    "exe",
+    "hwaccess-net",
+    "NetSupport",
+    "relambia-net"
+   ],
+   "reporter": "BobbyLOOPERBob"
+  },
+  "23ecba0be777d9b7a5683d0939d9ae17c4427c46e51ff959e91785d83c60efd1": {
+   "sha256_hash": "23ecba0be777d9b7a5683d0939d9ae17c4427c46e51ff959e91785d83c60efd1",
+   "file_name": "Voice.ai-Downloader-alphaver-9aab5f151e93466090a2c1fe0b2e9d6e(1).exe",
+   "file_type": "exe",
+   "signature": "zgRAT",
+   "first_seen": "2023-11-22 08:15:39",
+   "tags": [
+    "ai",
+    "exe",
+    "signed",
+    "zgRAT"
+   ],
+   "reporter": "moshsrv"
+  },
+  "f57cdd4806657478e1ead64234c2f6d038893d9be4c513f4d3624963b8a9e24c": {
+   "sha256_hash": "f57cdd4806657478e1ead64234c2f6d038893d9be4c513f4d3624963b8a9e24c",
+   "file_name": "f57cdd4806657478e1ead64234c2f6d038893d9be4c513f4d3624963b8a9e24c.bin",
+   "file_type": "exe",
+   "signature": null,
+   "first_seen": "2025-10-28 05:20:36",
+   "tags": [
+    "exe",
+    "Ollama",
+    "rootkit"
+   ],
+   "reporter": "KodaDr"
+  }
+ }
+}

@@ -1,0 +1,7 @@
+numpy
+scipy
+scikit-learn
+pyyaml
+yara-python
+matplotlib
+python-docx

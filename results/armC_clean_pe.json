@@ -1,0 +1,1583 @@
+{
+ "clean_pe/tmp_x/7-zip.dll": {
+  "hits": [],
+  "tiers": [],
+  "size": 101376
+ },
+ "clean_pe/tmp_x/7-zip32.dll": {
+  "hits": [],
+  "tiers": [],
+  "size": 67072
+ },
+ "clean_pe/tmp_x/7z.dll": {
+  "hits": [],
+  "tiers": [],
+  "size": 1892864
+ },
+ "clean_pe/tmp_x/7z.exe": {
+  "hits": [],
+  "tiers": [],
+  "size": 562176
+ },
+ "clean_pe/tmp_x/7zFM.exe": {
+  "hits": [],
+  "tiers": [],
+  "size": 986624
+ },
+ "clean_pe/tmp_x/7zG.exe": {
+  "hits": [],
+  "tiers": [],
+  "size": 708608
+ },
+ "clean_pe/tmp_x/ADExplorer.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 1259968
+ },
+ "clean_pe/tmp_x/ADExplorer64.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 661912
+ },
+ "clean_pe/tmp_x/ADInsight.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 5106056
+ },
+ "clean_pe/tmp_x/ADInsight64.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 1772416
+ },
+ "clean_pe/tmp_x/AccessEnum.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 264088
+ },
+ "clean_pe/tmp_x/Autologon.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 341072
+ },
+ "clean_pe/tmp_x/Autologon64.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 441224
+ },
+ "clean_pe/tmp_x/Autoruns.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 1809728
+ },
+ "clean_pe/tmp_x/Autoruns64.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 1931616
+ },
+ "clean_pe/tmp_x/Bginfo.exe": {
+  "hits": [
+   "T1_LLM_API_Key_Hardcoded",
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 2253104
+ },
+ "clean_pe/tmp_x/Bginfo64.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 2824984
+ },
+ "clean_pe/tmp_x/CPUSTRES.EXE": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 2181688
+ },
+ "clean_pe/tmp_x/CPUSTRES64.EXE": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 2862648
+ },
+ "clean_pe/tmp_x/Cacheset.exe": {
+  "hits": [
+   "T1_LLM_API_Key_Hardcoded",
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 424368
+ },
+ "clean_pe/tmp_x/Cacheset64.exe": {
+  "hits": [
+   "T1_LLM_API_Key_Hardcoded",
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 557488
+ },
+ "clean_pe/tmp_x/Clockres.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 338808
+ },
+ "clean_pe/tmp_x/Clockres64.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 440184
+ },
+ "clean_pe/tmp_x/Contig.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 236944
+ },
+ "clean_pe/tmp_x/Contig64.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 285632
+ },
+ "clean_pe/tmp_x/Coreinfo.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 967480
+ },
+ "clean_pe/tmp_x/Coreinfo64.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 517408
+ },
+ "clean_pe/tmp_x/CoreinfoEx.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 2426144
+ },
+ "clean_pe/tmp_x/CoreinfoEx64.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 1016608
+ },
+ "clean_pe/tmp_x/Dbgview.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 682808
+ },
+ "clean_pe/tmp_x/Desktops.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 184720
+ },
+ "clean_pe/tmp_x/Desktops64.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 217992
+ },
+ "clean_pe/tmp_x/DiskView.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 920456
+ },
+ "clean_pe/tmp_x/DiskView64.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 515976
+ },
+ "clean_pe/tmp_x/Diskmon.exe": {
+  "hits": [
+   "T1_LLM_API_Key_Hardcoded",
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 493432
+ },
+ "clean_pe/tmp_x/Diskmon64.exe": {
+  "hits": [
+   "T1_LLM_API_Key_Hardcoded",
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 634760
+ },
+ "clean_pe/tmp_x/FindLinks.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 170088
+ },
+ "clean_pe/tmp_x/FindLinks64.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 194440
+ },
+ "clean_pe/tmp_x/Listdlls.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 541496
+ },
+ "clean_pe/tmp_x/Listdlls64.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 293152
+ },
+ "clean_pe/tmp_x/LoadOrd.exe": {
+  "hits": [
+   "T1_LLM_API_Key_Hardcoded",
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 375696
+ },
+ "clean_pe/tmp_x/LoadOrd64.exe": {
+  "hits": [
+   "T1_LLM_API_Key_Hardcoded",
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 484232
+ },
+ "clean_pe/tmp_x/LoadOrdC.exe": {
+  "hits": [
+   "T1_LLM_API_Key_Hardcoded",
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 372600
+ },
+ "clean_pe/tmp_x/LoadOrdC64.exe": {
+  "hits": [
+   "T1_LLM_API_Key_Hardcoded",
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 480648
+ },
+ "clean_pe/tmp_x/Procmon.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 4260144
+ },
+ "clean_pe/tmp_x/Procmon64.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 2238760
+ },
+ "clean_pe/tmp_x/PsExec.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 697136
+ },
+ "clean_pe/tmp_x/PsExec64.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 806704
+ },
+ "clean_pe/tmp_x/PsGetsid.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 386336
+ },
+ "clean_pe/tmp_x/PsGetsid64.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 473376
+ },
+ "clean_pe/tmp_x/PsInfo.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 413496
+ },
+ "clean_pe/tmp_x/PsInfo64.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 498992
+ },
+ "clean_pe/tmp_x/PsLoggedon.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 151728
+ },
+ "clean_pe/tmp_x/PsLoggedon64.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 170160
+ },
+ "clean_pe/tmp_x/PsService.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 268168
+ },
+ "clean_pe/tmp_x/PsService64.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 322440
+ },
+ "clean_pe/tmp_x/RAMMap.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 743488
+ },
+ "clean_pe/tmp_x/RAMMap64.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 397848
+ },
+ "clean_pe/tmp_x/RDCMan-x86.exe": {
+  "hits": [
+   "T1_LLM_API_Key_Hardcoded",
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 68126208
+ },
+ "clean_pe/tmp_x/RDCMan.exe": {
+  "hits": [
+   "T1_LLM_API_Key_Hardcoded",
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 73861896
+ },
+ "clean_pe/tmp_x/RegDelNull.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 351104
+ },
+ "clean_pe/tmp_x/RegDelNull64.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 454016
+ },
+ "clean_pe/tmp_x/ShareEnum.exe": {
+  "hits": [
+   "T1_LLM_API_Key_Hardcoded",
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 497024
+ },
+ "clean_pe/tmp_x/ShareEnum64.exe": {
+  "hits": [
+   "T1_LLM_API_Key_Hardcoded",
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 643480
+ },
+ "clean_pe/tmp_x/ShellRunas.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 174976
+ },
+ "clean_pe/tmp_x/Sysmon.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 6162240
+ },
+ "clean_pe/tmp_x/Sysmon64.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 3203368
+ },
+ "clean_pe/tmp_x/Testlimit.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 231584
+ },
+ "clean_pe/tmp_x/Testlimit64.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 243888
+ },
+ "clean_pe/tmp_x/Uninstall.exe": {
+  "hits": [],
+  "tiers": [],
+  "size": 14848
+ },
+ "clean_pe/tmp_x/Volumeid.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 233640
+ },
+ "clean_pe/tmp_x/Volumeid64.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 169648
+ },
+ "clean_pe/tmp_x/Winobj.exe": {
+  "hits": [
+   "T1_LLM_API_Key_Hardcoded",
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 1443728
+ },
+ "clean_pe/tmp_x/Winobj64.exe": {
+  "hits": [
+   "T1_LLM_API_Key_Hardcoded",
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 1781632
+ },
+ "clean_pe/tmp_x/ZoomIt.exe": {
+  "hits": [
+   "T1_LLM_API_Key_Hardcoded",
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 137096544
+ },
+ "clean_pe/tmp_x/ZoomIt64.exe": {
+  "hits": [
+   "T1_LLM_API_Key_Hardcoded",
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 68774240
+ },
+ "clean_pe/tmp_x/_asyncio.pyd": {
+  "hits": [],
+  "tiers": [],
+  "size": 71448
+ },
+ "clean_pe/tmp_x/_bz2.pyd": {
+  "hits": [],
+  "tiers": [],
+  "size": 84760
+ },
+ "clean_pe/tmp_x/_ctypes.pyd": {
+  "hits": [],
+  "tiers": [],
+  "size": 124696
+ },
+ "clean_pe/tmp_x/_decimal.pyd": {
+  "hits": [],
+  "tiers": [],
+  "size": 253208
+ },
+ "clean_pe/tmp_x/_elementtree.pyd": {
+  "hits": [],
+  "tiers": [],
+  "size": 133400
+ },
+ "clean_pe/tmp_x/_hashlib.pyd": {
+  "hits": [],
+  "tiers": [],
+  "size": 64792
+ },
+ "clean_pe/tmp_x/_lzma.pyd": {
+  "hits": [],
+  "tiers": [],
+  "size": 159512
+ },
+ "clean_pe/tmp_x/_msi.pyd": {
+  "hits": [],
+  "tiers": [],
+  "size": 45336
+ },
+ "clean_pe/tmp_x/_multiprocessing.pyd": {
+  "hits": [],
+  "tiers": [],
+  "size": 35096
+ },
+ "clean_pe/tmp_x/_overlapped.pyd": {
+  "hits": [],
+  "tiers": [],
+  "size": 55576
+ },
+ "clean_pe/tmp_x/_queue.pyd": {
+  "hits": [],
+  "tiers": [],
+  "size": 32536
+ },
+ "clean_pe/tmp_x/_socket.pyd": {
+  "hits": [],
+  "tiers": [],
+  "size": 83224
+ },
+ "clean_pe/tmp_x/_sqlite3.pyd": {
+  "hits": [],
+  "tiers": [],
+  "size": 124696
+ },
+ "clean_pe/tmp_x/_ssl.pyd": {
+  "hits": [],
+  "tiers": [],
+  "size": 177432
+ },
+ "clean_pe/tmp_x/_uuid.pyd": {
+  "hits": [],
+  "tiers": [],
+  "size": 25368
+ },
+ "clean_pe/tmp_x/_wmi.pyd": {
+  "hits": [],
+  "tiers": [],
+  "size": 36632
+ },
+ "clean_pe/tmp_x/_zoneinfo.pyd": {
+  "hits": [],
+  "tiers": [],
+  "size": 47384
+ },
+ "clean_pe/tmp_x/accesschk.exe": {
+  "hits": [
+   "T1_LLM_API_Key_Hardcoded",
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 1468320
+ },
+ "clean_pe/tmp_x/accesschk64.exe": {
+  "hits": [
+   "T1_LLM_API_Key_Hardcoded",
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 810416
+ },
+ "clean_pe/tmp_x/adrestore.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 349576
+ },
+ "clean_pe/tmp_x/adrestore64.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 450952
+ },
+ "clean_pe/tmp_x/autorunsc.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 1317184
+ },
+ "clean_pe/tmp_x/autorunsc64.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 1460024
+ },
+ "clean_pe/tmp_x/ctrl2cap.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 255544
+ },
+ "clean_pe/tmp_x/dbgview64.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 761184
+ },
+ "clean_pe/tmp_x/dbgviewcli.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 444256
+ },
+ "clean_pe/tmp_x/dbgviewcli64.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 488800
+ },
+ "clean_pe/tmp_x/disk2vhd.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 1399184
+ },
+ "clean_pe/tmp_x/disk2vhd64.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 1442184
+ },
+ "clean_pe/tmp_x/diskext.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 340872
+ },
+ "clean_pe/tmp_x/diskext64.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 442744
+ },
+ "clean_pe/tmp_x/du.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 191264
+ },
+ "clean_pe/tmp_x/du64.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 234256
+ },
+ "clean_pe/tmp_x/efsdump.exe": {
+  "hits": [
+   "T1_LLM_API_Key_Hardcoded",
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 361336
+ },
+ "clean_pe/tmp_x/handle.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 761240
+ },
+ "clean_pe/tmp_x/handle64.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 416144
+ },
+ "clean_pe/tmp_x/hex2dec.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 394120
+ },
+ "clean_pe/tmp_x/hex2dec64.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 519560
+ },
+ "clean_pe/tmp_x/junction.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 204096
+ },
+ "clean_pe/tmp_x/junction64.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 250144
+ },
+ "clean_pe/tmp_x/ldmdump.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 154424
+ },
+ "clean_pe/tmp_x/libcrypto-3.dll": {
+  "hits": [],
+  "tiers": [],
+  "size": 5162776
+ },
+ "clean_pe/tmp_x/libffi-8.dll": {
+  "hits": [],
+  "tiers": [],
+  "size": 39696
+ },
+ "clean_pe/tmp_x/libssl-3.dll": {
+  "hits": [],
+  "tiers": [],
+  "size": 790296
+ },
+ "clean_pe/tmp_x/livekd.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 657208
+ },
+ "clean_pe/tmp_x/livekd64.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 394080
+ },
+ "clean_pe/tmp_x/logonsessions.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 455056
+ },
+ "clean_pe/tmp_x/logonsessions64.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 563088
+ },
+ "clean_pe/tmp_x/movefile.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 338808
+ },
+ "clean_pe/tmp_x/movefile64.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 440200
+ },
+ "clean_pe/tmp_x/notmyfault.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 641840
+ },
+ "clean_pe/tmp_x/notmyfault64.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 784704
+ },
+ "clean_pe/tmp_x/notmyfaultc.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 474912
+ },
+ "clean_pe/tmp_x/notmyfaultc64.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 599328
+ },
+ "clean_pe/tmp_x/ntfsinfo.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 139432
+ },
+ "clean_pe/tmp_x/ntfsinfo64.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 158896
+ },
+ "clean_pe/tmp_x/pendmoves.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 340360
+ },
+ "clean_pe/tmp_x/pendmoves64.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 441208
+ },
+ "clean_pe/tmp_x/pipelist.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 175904
+ },
+ "clean_pe/tmp_x/pipelist64.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 217888
+ },
+ "clean_pe/tmp_x/portmon.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 451392
+ },
+ "clean_pe/tmp_x/procdump.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 1374520
+ },
+ "clean_pe/tmp_x/procdump64.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 743752
+ },
+ "clean_pe/tmp_x/procexp.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 4838208
+ },
+ "clean_pe/tmp_x/procexp64.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 2537288
+ },
+ "clean_pe/tmp_x/psfile.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 234880
+ },
+ "clean_pe/tmp_x/psfile64.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 289168
+ },
+ "clean_pe/tmp_x/pskill.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 360256
+ },
+ "clean_pe/tmp_x/pskill64.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 440112
+ },
+ "clean_pe/tmp_x/pslist.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 217520
+ },
+ "clean_pe/tmp_x/pslist64.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 267136
+ },
+ "clean_pe/tmp_x/psloglist.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 312760
+ },
+ "clean_pe/tmp_x/psloglist64.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 378776
+ },
+ "clean_pe/tmp_x/pspasswd.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 222152
+ },
+ "clean_pe/tmp_x/pspasswd64.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 270768
+ },
+ "clean_pe/tmp_x/psping.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 293656
+ },
+ "clean_pe/tmp_x/psping64.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 352536
+ },
+ "clean_pe/tmp_x/psshutdown.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 659272
+ },
+ "clean_pe/tmp_x/psshutdown64.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 764736
+ },
+ "clean_pe/tmp_x/pssuspend.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 366920
+ },
+ "clean_pe/tmp_x/pssuspend64.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 448800
+ },
+ "clean_pe/tmp_x/pyexpat.pyd": {
+  "hits": [],
+  "tiers": [],
+  "size": 200472
+ },
+ "clean_pe/tmp_x/python.exe": {
+  "hits": [],
+  "tiers": [],
+  "size": 103192
+ },
+ "clean_pe/tmp_x/python3.dll": {
+  "hits": [],
+  "tiers": [],
+  "size": 68376
+ },
+ "clean_pe/tmp_x/python312.dll": {
+  "hits": [
+   "T1_LLM_API_Key_Hardcoded",
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 6972184
+ },
+ "clean_pe/tmp_x/pythonw.exe": {
+  "hits": [],
+  "tiers": [],
+  "size": 101656
+ },
+ "clean_pe/tmp_x/regjump.exe": {
+  "hits": [
+   "T1_LLM_API_Key_Hardcoded",
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 365968
+ },
+ "clean_pe/tmp_x/ru.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 348528
+ },
+ "clean_pe/tmp_x/ru64.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 450424
+ },
+ "clean_pe/tmp_x/sdelete.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 211992
+ },
+ "clean_pe/tmp_x/sdelete64.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 257048
+ },
+ "clean_pe/tmp_x/select.pyd": {
+  "hits": [],
+  "tiers": [],
+  "size": 31000
+ },
+ "clean_pe/tmp_x/sigcheck.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 447288
+ },
+ "clean_pe/tmp_x/sigcheck64.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 528184
+ },
+ "clean_pe/tmp_x/sqlite3.dll": {
+  "hits": [],
+  "tiers": [],
+  "size": 1504024
+ },
+ "clean_pe/tmp_x/streams.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 342392
+ },
+ "clean_pe/tmp_x/streams64.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 444280
+ },
+ "clean_pe/tmp_x/strings.exe": {
+  "hits": [
+   "T1_LLM_API_Key_Hardcoded",
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 370056
+ },
+ "clean_pe/tmp_x/strings64.exe": {
+  "hits": [
+   "T1_LLM_API_Key_Hardcoded",
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 478088
+ },
+ "clean_pe/tmp_x/sync.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 343424
+ },
+ "clean_pe/tmp_x/sync64.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 445296
+ },
+ "clean_pe/tmp_x/tcpvcon.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 202632
+ },
+ "clean_pe/tmp_x/tcpvcon64.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 250816
+ },
+ "clean_pe/tmp_x/tcpview.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 944520
+ },
+ "clean_pe/tmp_x/tcpview64.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 1087368
+ },
+ "clean_pe/tmp_x/unicodedata.pyd": {
+  "hits": [],
+  "tiers": [],
+  "size": 1137944
+ },
+ "clean_pe/tmp_x/vcruntime140.dll": {
+  "hits": [
+   "T1_LLM_API_Key_Hardcoded"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 109392
+ },
+ "clean_pe/tmp_x/vcruntime140_1.dll": {
+  "hits": [],
+  "tiers": [],
+  "size": 49520
+ },
+ "clean_pe/tmp_x/vmmap.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 5193152
+ },
+ "clean_pe/tmp_x/vmmap64.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 2758064
+ },
+ "clean_pe/tmp_x/whois.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 398712
+ },
+ "clean_pe/tmp_x/whois64.exe": {
+  "hits": [
+   "T1_Prompt_Residue"
+  ],
+  "tiers": [
+   "T1"
+  ],
+  "size": 523632
+ },
+ "clean_pe/tmp_x/winsound.pyd": {
+  "hits": [],
+  "tiers": [],
+  "size": 30488
+ }
+}
