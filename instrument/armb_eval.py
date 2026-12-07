@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Arm B evaluation, exactly per PRE-REGISTRATION.md."""
-import json, math, random
+import json, math, os, random, re
 import numpy as np
 from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import roc_auc_score
@@ -36,6 +36,27 @@ def thr_at_fpr(model, rows, cols, fpr=0.01):
     return float(s[-k])
 
 
+def rule_universe(names_file="cairn_rule_names.txt"):
+    """The 38 published rule names: the recorded list, else the YARA source."""
+    if os.path.exists(names_file):
+        names = [l.strip() for l in open(names_file) if l.strip()]
+    else:
+        src = open(os.environ.get("CAIRN_RULES", "cairn_rules_stock.yar")).read()
+        names = sorted(set(re.findall(r"^rule\s+([A-Za-z0-9_]+)", src, re.M)))
+    if len(names) != 38:
+        raise SystemExit(f"rule universe is {len(names)} names, expected 38")
+    return names
+
+
+def admissible(universe, pe_hits, cap):
+    """Rules whose clean-PE false-positive count is inside the budget.
+
+    A rule absent from pe_hits never fired on a clean PE file: zero hits, which
+    is inside any budget of zero or more, so it is admissible.
+    """
+    return {r for r in universe if pe_hits.get(r, 0) <= cap}
+
+
 def main():
     rows = load(); keys = list(rows)
     aimeta = json.load(open("corpus/manifest_raw.json"))["samples"]
@@ -60,8 +81,20 @@ def main():
         for h in r.get("hits", []):
             pe_hits[h] = pe_hits.get(h, 0) + 1
     n_pe = len(pe); cap = max(int(math.floor(0.01 * n_pe)), 1)
-    allowed = {r for r, c in pe_hits.items() if c <= cap}
-    print(f"clean PE n={n_pe}; rules kept at <={cap} PE hits: {len(allowed)}/38")
+    # The operating point is a budget on the rule set, not on the rules that
+    # happened to fire: a rule with zero clean-PE hits has zero false positives
+    # and is therefore admissible. Iterating over pe_hits instead of over the
+    # rule universe drops every silent rule, which is how v1.2.0 came to report
+    # arm A as 0/27 at this operating point.
+    universe = rule_universe()
+    allowed = admissible(universe, pe_hits, cap)
+    silent = [r for r in universe if pe_hits.get(r, 0) == 0]
+    assert set(silent) <= allowed, "a rule with zero clean-PE hits must be admissible"
+    over = {r: pe_hits[r] for r in universe if pe_hits.get(r, 0) > cap}
+    print(f"clean PE n={n_pe}; budget {cap} false positive(s); "
+          f"rules kept {len(allowed)}/{len(universe)}, "
+          f"of which {len(silent)} silent on clean PE")
+    print(f"  excluded for exceeding the budget: {over}")
     arma = json.load(open("corpus/armA_results.json"))
     for h in ai:
         hits = set(arma.get(h, {}).get("hits", []))

@@ -5,8 +5,12 @@
    "score": 9.57705610299507,
    "thr": 6.429480255446655,
    "B": true,
-   "A": false,
-   "A_rules": []
+   "A": true,
+   "A_rules": [
+    "T1_LLM_API_Endpoint",
+    "T2_Multi_Model_Provider_Cooccurrence",
+    "T3_CLOSEDQUORUM_LLM_Autonomous_Implant"
+   ]
   },
   "5191cf625dfc209a347f137b50aea199e82040fd5ee9086fb3e2de73c133f3cb": {
    "family": "CLOSEDQUORUM",
@@ -29,8 +33,11 @@
    "score": 9.57705610299507,
    "thr": 6.429480255446655,
    "B": true,
-   "A": false,
-   "A_rules": []
+   "A": true,
+   "A_rules": [
+    "T1_LLM_API_Endpoint",
+    "T2_Multi_Model_Provider_Cooccurrence"
+   ]
   },
   "eddbd0ecf7195d38fefae5b9d393abfa79e6f3f94bde19308ecef130a05a42e5": {
    "family": "CLOSEDQUORUM",
@@ -45,8 +52,10 @@
    "score": 8.072069057955048,
    "thr": 6.429480255446655,
    "B": true,
-   "A": false,
-   "A_rules": []
+   "A": true,
+   "A_rules": [
+    "T3_CLOSEDQUORUM_LLM_Autonomous_Implant"
+   ]
   },
   "39a5d10c83bcf30e0d187be60db8792d589d3e8ca4bda2754660914032be744b": {
    "family": "NetSupport",
@@ -61,56 +70,82 @@
    "score": 8.123672611398234,
    "thr": 6.704697231539096,
    "B": true,
-   "A": false,
-   "A_rules": []
+   "A": true,
+   "A_rules": [
+    "T1_Local_Model_Runtime",
+    "T3_PromptLock_LLM_Lua_Ransomware"
+   ]
   },
   "1458b6dc98a878f237bfb3c3f354ea6e12d76e340cefe55d6a1c9c7eb64c9aee": {
    "family": "PromptLock",
    "score": 8.123672611398234,
    "thr": 6.704697231539096,
    "B": true,
-   "A": false,
-   "A_rules": []
+   "A": true,
+   "A_rules": [
+    "T1_Local_Model_Runtime",
+    "T2_Local_Inference_Persistence",
+    "T3_PromptLock_LLM_Lua_Ransomware"
+   ]
   },
   "1612ab799df51a7f1169d3f47ea129356b42c8ad81286d05b0256f80c17d4089": {
    "family": "PromptLock",
    "score": 8.123672611398234,
    "thr": 6.704697231539096,
    "B": true,
-   "A": false,
-   "A_rules": []
+   "A": true,
+   "A_rules": [
+    "T1_Local_Model_Runtime",
+    "T3_PromptLock_LLM_Lua_Ransomware"
+   ]
   },
   "2755e1ec1e4c3c0cd94ebe43bd66391f05282b6020b2177ee3b939fdd33216f6": {
    "family": "PromptLock",
    "score": 8.123672611398234,
    "thr": 6.704697231539096,
    "B": true,
-   "A": false,
-   "A_rules": []
+   "A": true,
+   "A_rules": [
+    "T1_Local_Model_Runtime",
+    "T2_Local_Inference_Persistence",
+    "T3_PromptLock_LLM_Lua_Ransomware"
+   ]
   },
   "7bbb06479a2e554e450beb2875ea19237068aa1055a4d56215f4e9a2317f8ce6": {
    "family": "PromptLock",
    "score": 8.123672611398234,
    "thr": 6.704697231539096,
    "B": true,
-   "A": false,
-   "A_rules": []
+   "A": true,
+   "A_rules": [
+    "T1_Local_Model_Runtime",
+    "T2_Local_Inference_Persistence",
+    "T3_PromptLock_LLM_Lua_Ransomware"
+   ]
   },
   "b43e7d481c4fdc9217e17908f3a4efa351a1dab867ca902883205fe7d1aab5e7": {
    "family": "PromptLock",
    "score": 8.123672611398234,
    "thr": 6.704697231539096,
    "B": true,
-   "A": false,
-   "A_rules": []
+   "A": true,
+   "A_rules": [
+    "T1_Local_Model_Runtime",
+    "T2_Local_Inference_Persistence",
+    "T3_PromptLock_LLM_Lua_Ransomware"
+   ]
   },
   "e24fe0dd0bf8d3943d9c4282f172746af6b0787539b371e6626bdb86605ccd70": {
    "family": "PromptLock",
    "score": 8.123672611398234,
    "thr": 6.704697231539096,
    "B": true,
-   "A": false,
-   "A_rules": []
+   "A": true,
+   "A_rules": [
+    "T1_Local_Model_Runtime",
+    "T2_Local_Inference_Persistence",
+    "T3_PromptLock_LLM_Lua_Ransomware"
+   ]
   },
   "11f5c91d24c9d1eee16dacacfb9160e299544c1a854af92f79daf88364cea0b6": {
    "family": "PromptSpy",
@@ -217,11 +252,48 @@
    "A_rules": []
   }
  },
- "armA_tpr": 0.0,
+ "armA_tpr": 0.37037037037037035,
  "armB_tpr": 0.48148148148148145,
- "mcnemar_p": 0.000244140625,
+ "mcnemar_p": 0.25,
  "auc": 0.9059357370615649,
- "allowed_rules": [],
+ "allowed_rules": [
+  "T1_AI_Brand_PE_Resource",
+  "T1_Chinese_LLM_Provider",
+  "T1_Codegen_Residue",
+  "T1_LLM_API_Endpoint",
+  "T1_Local_Model_Runtime",
+  "T1_Orchestration_Terms",
+  "T1_Tool_Call_Syntax",
+  "T2_AI_Decoy_Prompt_In_Malware",
+  "T2_Agentic_Offensive_Tasking",
+  "T2_Discord_C2_Webhook",
+  "T2_Local_Inference_Deploy",
+  "T2_Local_Inference_Persistence",
+  "T2_MCP_Client_Endpoint_PE",
+  "T2_Multi_Model_Provider_Cooccurrence",
+  "T2_Shell_Execution_Cooccurrence",
+  "T2_Telegram_LLM_C2",
+  "T3_C2AGENT_Go_LLM_Operated_Agentic_Implant",
+  "T3_CARBONATO_Hermes_Agent_AI_Key_Loot_Implant",
+  "T3_CLOSEDQUORUM_LLM_Autonomous_Implant",
+  "T3_FRUITSHELL_PowerShell_AI_Decoy_ReverseShell",
+  "T3_GUARDBREAKER_VBS_Anti_AI_Guardrail_Trigger",
+  "T3_HOLLOWCLAD_AI_Evasion_Fake_Cracker",
+  "T3_HONESTCUE_LLM_Probe_Loader",
+  "T3_LAMEHUG_Python_HuggingFace_Abuser",
+  "T3_LUNAV2_Glide_Linked_Telegram_RAT",
+  "T3_MANTLEMAZE_BYOVD_AI_Evasion_Loader",
+  "T3_PANDORA_Defacement_OpenAI_Tool",
+  "T3_PLOTSAFE_GoKrypt_ACRStealer",
+  "T3_PROMPTFLUX_VBS_Dropper",
+  "T3_PROMPTSTEAL_PyInstaller_AI_Credential_Stealer",
+  "T3_PromptLock_LLM_Lua_Ransomware",
+  "T3_QUIETVAULT_JS_Telemetry_Spy",
+  "T3_ROZESHELL_AMSI_Bypass_CscExe_Loader",
+  "T3_TEAMPCP_Backdoored_LiteLLM_Proxy",
+  "T3_VOLTA_Autodoxer_Stealer_LLM_Target_Assessment",
+  "T3_WURM_Python_Impacket_LLM_Worm"
+ ],
  "label_shuffle_tpr": 0.23684210526315788,
  "noise_hits": 0
 }

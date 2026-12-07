@@ -10,13 +10,15 @@ Operating point fixed at <=1% false positives on 189 legitimate Windows binaries
 
 | | arm A: published CAIRN rules | arm B: this instrument |
 | --- | --- | --- |
-| Detected | 0 / 27 | 13 / 27 |
-| TPR | 0.0% | 48.1% (95% CI 28.7-68.1) |
-| Detected by B only | | 13 |
+| Detected | 10 / 27 | 13 / 27 |
+| TPR | 37.0% (95% CI 19.4-57.6) | 48.1% (95% CI 28.7-68.1) |
+| Detected by B only | | 3 |
 | Detected by A only | 0 | |
-| Exact McNemar p | | 0.0002 |
+| Exact McNemar p | | 0.25 |
 
-Arm A detects 59.3% of the same samples only when its false-positive rate on legitimate Windows binaries is 81.0%. At a budget anyone could deploy, no rule in the published set survives.
+Arm A detects 59.3% of the same samples only when its false-positive rate on legitimate Windows binaries is 81.0%. At a 1% budget, two of the 38 rules are unusable and the 36 that survive detect 37.0%.
+
+**Arm B does not beat arm A at that operating point.** It detects three more samples and none fewer, but the pre-registered decision rule needs twice arm A's rate and a McNemar p below 0.05; 13 against 20 and p = 0.25 both fail, so the primary endpoint is reported as a negative. What the paper does establish is the specificity finding above.
 
 Arm B separates AI-integrated samples from 151 ordinary malware samples at AUC 0.906. Its false-positive rates at the same threshold: 0.0% on ordinary malware, 0.0% on 400 clean source files, 0.2% on 623 clean Linux binaries.
 
@@ -36,7 +38,7 @@ python3 instrument/armb_features.py clean   # features for the clean corpora
 python3 instrument/armb_eval.py             # the pre-registered evaluation
 ```
 
-The evaluation prints the paired primary endpoint first, then the secondary AUC, then the two controls (label shuffle, decode-on-noise). On the frozen artifacts in `results/` it reproduces byte-identical output.
+The evaluation prints the paired primary endpoint first, then the secondary AUC, then the two controls (label shuffle, decode-on-noise). On the frozen artifacts in `results/` it reproduces the published numbers, and `tests/test_operating_point.py` fails if arm A's operating point is built from the rules that happened to fire instead of from the 38-rule set in `instrument/cairn_rule_names.txt`.
 
 ## Layout
 
