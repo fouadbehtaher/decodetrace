@@ -262,11 +262,11 @@ ARTIFACT_ADD = (
     "[14], with its tests. The evaluation harness for that section - lmh_eval.py, "
     "diag_classes.py, freeze_holdout.py, download_holdout.py, holdout_eval.py and "
     "the table generators - together with the rule snapshots, the frozen held-out "
-    "list and every result file, is included in this paper's artifact as the "
-    "directory detector_eval/, released with the code at "
-    "https://github.com/fouadbehtaher/decodetrace and archived at DOI "
-    "10.5281/zenodo.24871374. No malware sample is included; the corpus manifests "
-    "and their hashes are."
+    "list and every result file, is in detector_eval/ of the artifact repository "
+    "at https://github.com/fouadbehtaher/decodetrace (commit ab52446), which also "
+    "carries the rest of the artifact archived at DOI 10.5281/zenodo.24871374. No "
+    "malware sample is in the repository; the corpus manifests and their hashes "
+    "are."
 )
 
 REFERENCES = [
