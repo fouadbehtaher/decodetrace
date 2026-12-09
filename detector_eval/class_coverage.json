@@ -1,0 +1,207 @@
+{
+ "promptspy": {
+  "MALW_VOLTA_AUTODOXER_Indicators": {
+   "n": 6,
+   "class_hits": {
+    "ep": 0,
+    "g": 0,
+    "p": 0
+   },
+   "fire": 0,
+   "yara_fire": 0
+  },
+  "MALW_PromptLock_Indicators": {
+   "n": 6,
+   "class_hits": {
+    "llm": 0,
+    "ps": 0,
+    "pr": 6
+   },
+   "fire": 0,
+   "yara_fire": 0
+  },
+  "MALW_LAMEHUG_Indicators": {
+   "n": 6,
+   "class_hits": {
+    "hf": 0,
+    "c": 0,
+    "p": 4
+   },
+   "fire": 0,
+   "yara_fire": 0
+  },
+  "MALW_LLM_API_And_Injection_Combo": {
+   "n": 6,
+   "class_hits": {
+    "api": 1,
+    "inj": 0
+   },
+   "fire": 0,
+   "yara_fire": 0
+  }
+ },
+ "promptlock": {
+  "MALW_VOLTA_AUTODOXER_Indicators": {
+   "n": 7,
+   "class_hits": {
+    "ep": 7,
+    "g": 0,
+    "p": 0
+   },
+   "fire": 0,
+   "yara_fire": 0
+  },
+  "MALW_PromptLock_Indicators": {
+   "n": 7,
+   "class_hits": {
+    "llm": 7,
+    "ps": 0,
+    "pr": 7
+   },
+   "fire": 0,
+   "yara_fire": 0
+  },
+  "MALW_LAMEHUG_Indicators": {
+   "n": 7,
+   "class_hits": {
+    "hf": 0,
+    "c": 7,
+    "p": 3
+   },
+   "fire": 0,
+   "yara_fire": 0
+  },
+  "MALW_LLM_API_And_Injection_Combo": {
+   "n": 7,
+   "class_hits": {
+    "api": 0,
+    "inj": 3
+   },
+   "fire": 0,
+   "yara_fire": 0
+  }
+ },
+ "other_ai": {
+  "MALW_VOLTA_AUTODOXER_Indicators": {
+   "n": 14,
+   "class_hits": {
+    "ep": 2,
+    "g": 0,
+    "p": 0
+   },
+   "fire": 0,
+   "yara_fire": 0
+  },
+  "MALW_PromptLock_Indicators": {
+   "n": 14,
+   "class_hits": {
+    "llm": 2,
+    "ps": 8,
+    "pr": 9
+   },
+   "fire": 2,
+   "yara_fire": 0
+  },
+  "MALW_LAMEHUG_Indicators": {
+   "n": 14,
+   "class_hits": {
+    "hf": 0,
+    "c": 7,
+    "p": 8
+   },
+   "fire": 0,
+   "yara_fire": 0
+  },
+  "MALW_LLM_API_And_Injection_Combo": {
+   "n": 14,
+   "class_hits": {
+    "api": 2,
+    "inj": 7
+   },
+   "fire": 2,
+   "yara_fire": 0
+  }
+ },
+ "control": {
+  "MALW_VOLTA_AUTODOXER_Indicators": {
+   "n": 151,
+   "class_hits": {
+    "ep": 0,
+    "g": 0,
+    "p": 0
+   },
+   "fire": 0,
+   "yara_fire": 0
+  },
+  "MALW_PromptLock_Indicators": {
+   "n": 151,
+   "class_hits": {
+    "llm": 0,
+    "ps": 8,
+    "pr": 105
+   },
+   "fire": 0,
+   "yara_fire": 0
+  },
+  "MALW_LAMEHUG_Indicators": {
+   "n": 151,
+   "class_hits": {
+    "hf": 0,
+    "c": 11,
+    "p": 73
+   },
+   "fire": 0,
+   "yara_fire": 0
+  },
+  "MALW_LLM_API_And_Injection_Combo": {
+   "n": 151,
+   "class_hits": {
+    "api": 0,
+    "inj": 28
+   },
+   "fire": 0,
+   "yara_fire": 0
+  }
+ },
+ "clean_pe": {
+  "MALW_VOLTA_AUTODOXER_Indicators": {
+   "n": 189,
+   "class_hits": {
+    "ep": 0,
+    "g": 0,
+    "p": 2
+   },
+   "fire": 0,
+   "yara_fire": 0
+  },
+  "MALW_PromptLock_Indicators": {
+   "n": 189,
+   "class_hits": {
+    "llm": 0,
+    "ps": 6,
+    "pr": 26
+   },
+   "fire": 0,
+   "yara_fire": 0
+  },
+  "MALW_LAMEHUG_Indicators": {
+   "n": 189,
+   "class_hits": {
+    "hf": 0,
+    "c": 6,
+    "p": 83
+   },
+   "fire": 0,
+   "yara_fire": 0
+  },
+  "MALW_LLM_API_And_Injection_Combo": {
+   "n": 189,
+   "class_hits": {
+    "api": 0,
+    "inj": 46
+   },
+   "fire": 0,
+   "yara_fire": 0
+  }
+ }
+}

@@ -1,0 +1,1035 @@
+{
+ "freeze_sha256": "57284d19efd636b9425547ef108600b6d771ef59dcd3457f3986f147b6ad4db5",
+ "rules": {
+  "v1": "1166cf11e418e1b76185b33a5feefe6b6e73a5901e8af80d000a730f198eac80",
+  "v2": "2f66a9cad921ebaae1ce86626d2878e1b3143e2f608b03313ac23559c35652e5"
+ },
+ "harness_sha256": "016e7db8d92ccb42c32ec11329a57eba978303bb1906ab11d0e5a13881b9298d",
+ "holdout": {
+  "01750495050a8b17a62a61e607cd3344c771b102f6d46e9e99c313fe266d866e": {
+   "file": "01750495050a8b17a62a61e607cd3344c771b102f6d46e9e99c313fe266d866e.rar",
+   "size": 9096828,
+   "signature": null,
+   "tags": [
+    "GPT",
+    "pw-999",
+    "rar"
+   ],
+   "file_type": "rar",
+   "found_by": "tag:gpt",
+   "v1": {
+    "raw": [],
+    "package": [],
+    "expanded": [],
+    "flagged": false,
+    "container": false
+   },
+   "v2": {
+    "raw": [],
+    "package": [],
+    "expanded": [],
+    "flagged": false,
+    "container": false
+   }
+  },
+  "0bfa57b1afc0367ae7663b769bcaacf6d4d59c802a011dd9c11811409a36e342": {
+   "file": "0bfa57b1afc0367ae7663b769bcaacf6d4d59c802a011dd9c11811409a36e342.msi",
+   "size": 8471040,
+   "signature": null,
+   "tags": [
+    "GPT",
+    "msi"
+   ],
+   "file_type": "msi",
+   "found_by": "tag:gpt",
+   "v1": {
+    "raw": [],
+    "package": [],
+    "expanded": [],
+    "flagged": false,
+    "container": false
+   },
+   "v2": {
+    "raw": [],
+    "package": [],
+    "expanded": [],
+    "flagged": false,
+    "container": false
+   }
+  },
+  "113258b322be3865bb1476d100c92d7381c522f8737d2f5fe26e2fbdc5088616": {
+   "file": "113258b322be3865bb1476d100c92d7381c522f8737d2f5fe26e2fbdc5088616.rar",
+   "size": 5687039,
+   "signature": null,
+   "tags": [
+    "GPT",
+    "pw-888",
+    "rar"
+   ],
+   "file_type": "rar",
+   "found_by": "tag:gpt",
+   "v1": {
+    "raw": [],
+    "package": [],
+    "expanded": [],
+    "flagged": false,
+    "container": false
+   },
+   "v2": {
+    "raw": [],
+    "package": [],
+    "expanded": [],
+    "flagged": false,
+    "container": false
+   }
+  },
+  "2fb6bac367ec786379760f390302ecfb48a9e859edce5ffa9a6d2a72d782aed3": {
+   "file": "2fb6bac367ec786379760f390302ecfb48a9e859edce5ffa9a6d2a72d782aed3.rar",
+   "size": 412620,
+   "signature": null,
+   "tags": [
+    "GPT",
+    "pw-888",
+    "rar"
+   ],
+   "file_type": "rar",
+   "found_by": "tag:gpt",
+   "v1": {
+    "raw": [],
+    "package": [],
+    "expanded": [],
+    "flagged": false,
+    "container": false
+   },
+   "v2": {
+    "raw": [],
+    "package": [],
+    "expanded": [],
+    "flagged": false,
+    "container": false
+   }
+  },
+  "2fc949e23c1f908288f59ee5f760cb3d7634bb1cb473072916eb770c69c553d5": {
+   "file": "2fc949e23c1f908288f59ee5f760cb3d7634bb1cb473072916eb770c69c553d5.exe",
+   "size": 11450304,
+   "signature": null,
+   "tags": [
+    "exe",
+    "GPT",
+    "signed"
+   ],
+   "file_type": "exe",
+   "found_by": "tag:gpt",
+   "v1": {
+    "raw": [],
+    "package": [],
+    "expanded": [],
+    "flagged": false,
+    "container": false
+   },
+   "v2": {
+    "raw": [],
+    "package": [],
+    "expanded": [],
+    "flagged": false,
+    "container": false
+   }
+  },
+  "454e9baffc5051ebadbee3026d4b1d64fbb613140dfa0859f3a3d4b790509153": {
+   "file": "454e9baffc5051ebadbee3026d4b1d64fbb613140dfa0859f3a3d4b790509153.gz",
+   "size": 20028720,
+   "signature": null,
+   "tags": [
+    "chatgpt",
+    "gz"
+   ],
+   "file_type": "gz",
+   "found_by": "tag:chatgpt",
+   "v1": {
+    "raw": [],
+    "package": [],
+    "expanded": [],
+    "flagged": false,
+    "container": false
+   },
+   "v2": {
+    "raw": [],
+    "package": [],
+    "expanded": [],
+    "flagged": false,
+    "container": false
+   }
+  },
+  "4676bcd66adef10310c42e6c812e9dfe5a6a2de497cbec0cb95b5d1b8b3f66c9": {
+   "file": "4676bcd66adef10310c42e6c812e9dfe5a6a2de497cbec0cb95b5d1b8b3f66c9.elf",
+   "size": 7659332,
+   "signature": null,
+   "tags": [
+    "elf",
+    "Garble",
+    "go",
+    "MCP",
+    "n4d",
+    "NadMesh",
+    "UPX",
+    "worm"
+   ],
+   "file_type": "elf",
+   "found_by": "tag:mcp",
+   "v1": {
+    "raw": [],
+    "package": [],
+    "expanded": [],
+    "flagged": false,
+    "container": false
+   },
+   "v2": {
+    "raw": [],
+    "package": [],
+    "expanded": [],
+    "flagged": false,
+    "container": false
+   }
+  },
+  "4dfb2a5c08058eab6efff6d3bed91d67f781312ff0be64d51d70bb39f61f93c9": {
+   "file": "4dfb2a5c08058eab6efff6d3bed91d67f781312ff0be64d51d70bb39f61f93c9.zip",
+   "size": 5843300,
+   "signature": null,
+   "tags": [
+    "GPT",
+    "zip"
+   ],
+   "file_type": "zip",
+   "found_by": "tag:gpt",
+   "v1": {
+    "raw": [],
+    "package": [],
+    "expanded": [],
+    "flagged": false,
+    "container": true
+   },
+   "v2": {
+    "raw": [],
+    "package": [],
+    "expanded": [],
+    "flagged": false,
+    "container": true
+   }
+  },
+  "5396c6c41584959beea2b5058c5e90d776d2908fbdfaeb08cda924c00b9bd9db": {
+   "file": "5396c6c41584959beea2b5058c5e90d776d2908fbdfaeb08cda924c00b9bd9db.msi",
+   "size": 1367040,
+   "signature": null,
+   "tags": [
+    "GPT",
+    "msi",
+    "signed"
+   ],
+   "file_type": "msi",
+   "found_by": "tag:gpt",
+   "v1": {
+    "raw": [],
+    "package": [],
+    "expanded": [],
+    "flagged": false,
+    "container": false
+   },
+   "v2": {
+    "raw": [],
+    "package": [],
+    "expanded": [],
+    "flagged": false,
+    "container": false
+   }
+  },
+  "5749e40b4bb4dd5c0a4b752e5894c1b28238bdef0c851bfcefcbfbf7d3ce7cb7": {
+   "file": "5749e40b4bb4dd5c0a4b752e5894c1b28238bdef0c851bfcefcbfbf7d3ce7cb7.msi",
+   "size": 6179840,
+   "signature": null,
+   "tags": [
+    "GPT",
+    "msi"
+   ],
+   "file_type": "msi",
+   "found_by": "tag:gpt",
+   "v1": {
+    "raw": [],
+    "package": [],
+    "expanded": [],
+    "flagged": false,
+    "container": false
+   },
+   "v2": {
+    "raw": [],
+    "package": [],
+    "expanded": [],
+    "flagged": false,
+    "container": false
+   }
+  },
+  "5b1280ee7a367e40f824d779c603ff222c35148d41c1b5ce1482623c6b1624be": {
+   "file": "5b1280ee7a367e40f824d779c603ff222c35148d41c1b5ce1482623c6b1624be.msi",
+   "size": 6189056,
+   "signature": null,
+   "tags": [
+    "GPT",
+    "msi"
+   ],
+   "file_type": "msi",
+   "found_by": "tag:gpt",
+   "v1": {
+    "raw": [],
+    "package": [],
+    "expanded": [],
+    "flagged": false,
+    "container": false
+   },
+   "v2": {
+    "raw": [],
+    "package": [],
+    "expanded": [],
+    "flagged": false,
+    "container": false
+   }
+  },
+  "5ce53eeac3aedcfaf5b593b53a53f59217f880331413f3da30b6966b25f1e4df": {
+   "file": "5ce53eeac3aedcfaf5b593b53a53f59217f880331413f3da30b6966b25f1e4df.exe",
+   "size": 641536,
+   "signature": "Emotet",
+   "tags": [
+    "Beretta",
+    "Clipper",
+    "Emotet",
+    "exe",
+    "MCP",
+    "MIOU",
+    "stealer"
+   ],
+   "file_type": "exe",
+   "found_by": "tag:mcp",
+   "v1": {
+    "raw": [],
+    "package": [],
+    "expanded": [],
+    "flagged": false,
+    "container": false
+   },
+   "v2": {
+    "raw": [],
+    "package": [],
+    "expanded": [],
+    "flagged": false,
+    "container": false
+   }
+  },
+  "5e86690eda5da11ff95e7264f1a9337c3c3194605bb29a1798a16cad8accc433": {
+   "file": "5e86690eda5da11ff95e7264f1a9337c3c3194605bb29a1798a16cad8accc433.py",
+   "size": 111943,
+   "signature": "PythonStealer",
+   "tags": [
+    "deepseek",
+    "github",
+    "py",
+    "Python",
+    "PythonStealer",
+    "script"
+   ],
+   "file_type": "py",
+   "found_by": "tag:deepseek",
+   "v1": {
+    "raw": [],
+    "package": [],
+    "expanded": [],
+    "flagged": false,
+    "container": false
+   },
+   "v2": {
+    "raw": [],
+    "package": [],
+    "expanded": [],
+    "flagged": false,
+    "container": false
+   }
+  },
+  "707e89148589beeb0d1602cc080ae609bc4203b0fd074e80bf8f23159588c0ee": {
+   "file": "707e89148589beeb0d1602cc080ae609bc4203b0fd074e80bf8f23159588c0ee.exe",
+   "size": 10243072,
+   "signature": "Emotet",
+   "tags": [
+    "Beretta",
+    "Clipper",
+    "Emotet",
+    "exe",
+    "MCP",
+    "MIOU",
+    "stealer"
+   ],
+   "file_type": "exe",
+   "found_by": "tag:mcp",
+   "v1": {
+    "raw": [],
+    "package": [],
+    "expanded": [],
+    "flagged": false,
+    "container": false
+   },
+   "v2": {
+    "raw": [],
+    "package": [],
+    "expanded": [],
+    "flagged": false,
+    "container": false
+   }
+  },
+  "74a3e7e6b4847394bc961d6e34c816a9ea2ecfe570d4e28bd555557c62dd380b": {
+   "file": "74a3e7e6b4847394bc961d6e34c816a9ea2ecfe570d4e28bd555557c62dd380b.rar",
+   "size": 730034,
+   "signature": null,
+   "tags": [
+    "GPT",
+    "pw-888",
+    "rar"
+   ],
+   "file_type": "rar",
+   "found_by": "tag:gpt",
+   "v1": {
+    "raw": [],
+    "package": [],
+    "expanded": [],
+    "flagged": false,
+    "container": false
+   },
+   "v2": {
+    "raw": [],
+    "package": [],
+    "expanded": [],
+    "flagged": false,
+    "container": false
+   }
+  },
+  "7977f46c0eee7707685f53903e91415ff514c4a5e230ae9da7c4bbc13f2db6c3": {
+   "file": "7977f46c0eee7707685f53903e91415ff514c4a5e230ae9da7c4bbc13f2db6c3.exe",
+   "size": 82409961,
+   "signature": null,
+   "tags": [
+    "deepseek",
+    "exe",
+    "malware"
+   ],
+   "file_type": "exe",
+   "found_by": "tag:deepseek",
+   "v1": {
+    "raw": [],
+    "package": [],
+    "expanded": [],
+    "flagged": false,
+    "container": false
+   },
+   "v2": {
+    "raw": [],
+    "package": [],
+    "expanded": [],
+    "flagged": false,
+    "container": false
+   }
+  },
+  "7f2b10f2837c9c9a9b8b9f8a14f620618a019fb037ffb1681b923f0fb34104d5": {
+   "file": "7f2b10f2837c9c9a9b8b9f8a14f620618a019fb037ffb1681b923f0fb34104d5.gz",
+   "size": 7046683,
+   "signature": null,
+   "tags": [
+    "ai-agent",
+    "claude-hooks",
+    "exfiltration",
+    "gz",
+    "npm",
+    "supply-chain"
+   ],
+   "file_type": "gz",
+   "found_by": "tag:ai-agent",
+   "v1": {
+    "raw": [],
+    "package": [],
+    "expanded": [],
+    "flagged": false,
+    "container": false
+   },
+   "v2": {
+    "raw": [],
+    "package": [],
+    "expanded": [],
+    "flagged": false,
+    "container": false
+   }
+  },
+  "8e615f192dbbb13f51df1e2fdc0a1d31912d0936c83c189b6721d690322d90b9": {
+   "file": "8e615f192dbbb13f51df1e2fdc0a1d31912d0936c83c189b6721d690322d90b9.py",
+   "size": 493685,
+   "signature": "PythonStealer",
+   "tags": [
+    "deepseek",
+    "github",
+    "py",
+    "Python",
+    "PythonStealer",
+    "script"
+   ],
+   "file_type": "py",
+   "found_by": "tag:deepseek",
+   "v1": {
+    "raw": [],
+    "package": [],
+    "expanded": [],
+    "flagged": false,
+    "container": false
+   },
+   "v2": {
+    "raw": [],
+    "package": [],
+    "expanded": [],
+    "flagged": false,
+    "container": false
+   }
+  },
+  "9289ee078423be8aea6146d18a72c1adb10938b3c83d832f81624fd1249896ec": {
+   "file": "9289ee078423be8aea6146d18a72c1adb10938b3c83d832f81624fd1249896ec.apk",
+   "size": 9213686,
+   "signature": null,
+   "tags": [
+    "android",
+    "apk",
+    "deepseek",
+    "malware",
+    "signed"
+   ],
+   "file_type": "apk",
+   "found_by": "tag:deepseek",
+   "v1": {
+    "raw": [],
+    "package": [],
+    "expanded": [],
+    "flagged": false,
+    "container": true
+   },
+   "v2": {
+    "raw": [],
+    "package": [],
+    "expanded": [],
+    "flagged": false,
+    "container": true
+   }
+  },
+  "934f87fdc0aa5bfdf4b572a7fd56e4e139fe1974396d1bbb09d2c222bdb838a0": {
+   "file": "934f87fdc0aa5bfdf4b572a7fd56e4e139fe1974396d1bbb09d2c222bdb838a0.exe",
+   "size": 15821775,
+   "signature": null,
+   "tags": [
+    "deepseek",
+    "exe"
+   ],
+   "file_type": "exe",
+   "found_by": "tag:deepseek",
+   "v1": {
+    "raw": [],
+    "package": [],
+    "expanded": [],
+    "flagged": false,
+    "container": false
+   },
+   "v2": {
+    "raw": [],
+    "package": [],
+    "expanded": [],
+    "flagged": false,
+    "container": false
+   }
+  },
+  "9721cc04c48e4aa59557c75d1212d1c56bfd3481ee0f75662f77d2929ad5ca01": {
+   "file": "9721cc04c48e4aa59557c75d1212d1c56bfd3481ee0f75662f77d2929ad5ca01.py",
+   "size": 549498,
+   "signature": "PythonStealer",
+   "tags": [
+    "deepseek",
+    "github",
+    "py",
+    "Python",
+    "PythonStealer",
+    "script"
+   ],
+   "file_type": "py",
+   "found_by": "tag:deepseek",
+   "v1": {
+    "raw": [],
+    "package": [],
+    "expanded": [],
+    "flagged": false,
+    "container": false
+   },
+   "v2": {
+    "raw": [],
+    "package": [],
+    "expanded": [],
+    "flagged": false,
+    "container": false
+   }
+  },
+  "9d09a10bfa2aeb89aba5e20e88fb4fc1f56392d859d0592db66221a9f00000c4": {
+   "file": "9d09a10bfa2aeb89aba5e20e88fb4fc1f56392d859d0592db66221a9f00000c4.exe",
+   "size": 8192,
+   "signature": "PythonStealer",
+   "tags": [
+    "deepseek",
+    "exe",
+    "github",
+    "PythonStealerDownloader",
+    "StealerDownloader"
+   ],
+   "file_type": "exe",
+   "found_by": "tag:deepseek",
+   "v1": {
+    "raw": [],
+    "package": [],
+    "expanded": [],
+    "flagged": false,
+    "container": false
+   },
+   "v2": {
+    "raw": [],
+    "package": [],
+    "expanded": [],
+    "flagged": false,
+    "container": false
+   }
+  },
+  "a20cbb7c7ded45a0dbd523495d13f3dc4e5e93c8cbac5c0c562df7c00824be6d": {
+   "file": "a20cbb7c7ded45a0dbd523495d13f3dc4e5e93c8cbac5c0c562df7c00824be6d.py",
+   "size": 504698,
+   "signature": "PythonStealer",
+   "tags": [
+    "deepseek",
+    "github",
+    "py",
+    "Python",
+    "PythonStealer",
+    "script"
+   ],
+   "file_type": "py",
+   "found_by": "tag:deepseek",
+   "v1": {
+    "raw": [],
+    "package": [],
+    "expanded": [],
+    "flagged": false,
+    "container": false
+   },
+   "v2": {
+    "raw": [],
+    "package": [],
+    "expanded": [],
+    "flagged": false,
+    "container": false
+   }
+  },
+  "a573fbc50dfba297c93ee3e69b17345341c6c455d8f04dd712720f36e6f331dd": {
+   "file": "a573fbc50dfba297c93ee3e69b17345341c6c455d8f04dd712720f36e6f331dd.py",
+   "size": 111564,
+   "signature": "PythonStealer",
+   "tags": [
+    "deepseek",
+    "github",
+    "py",
+    "Python",
+    "PythonStealer",
+    "script"
+   ],
+   "file_type": "py",
+   "found_by": "tag:deepseek",
+   "v1": {
+    "raw": [],
+    "package": [],
+    "expanded": [],
+    "flagged": false,
+    "container": false
+   },
+   "v2": {
+    "raw": [],
+    "package": [],
+    "expanded": [],
+    "flagged": false,
+    "container": false
+   }
+  },
+  "b50d3dc8f2c4e0aa5baf94cd7e5f9325129a4ea98cbe5813db546472c9643c23": {
+   "file": "b50d3dc8f2c4e0aa5baf94cd7e5f9325129a4ea98cbe5813db546472c9643c23.py",
+   "size": 546705,
+   "signature": "PythonStealer",
+   "tags": [
+    "deepseek",
+    "github",
+    "py",
+    "Python",
+    "PythonStealer",
+    "script"
+   ],
+   "file_type": "py",
+   "found_by": "tag:deepseek",
+   "v1": {
+    "raw": [],
+    "package": [],
+    "expanded": [],
+    "flagged": false,
+    "container": false
+   },
+   "v2": {
+    "raw": [],
+    "package": [],
+    "expanded": [],
+    "flagged": false,
+    "container": false
+   }
+  },
+  "b6abbfece488080e23f5498ecf006ec02de9fa98b74ce3c385c53a0696ec0e0c": {
+   "file": "b6abbfece488080e23f5498ecf006ec02de9fa98b74ce3c385c53a0696ec0e0c.exe",
+   "size": 44544,
+   "signature": null,
+   "tags": [
+    "Beretta",
+    "Clipper",
+    "exe",
+    "MCP",
+    "MIOU",
+    "stealer"
+   ],
+   "file_type": "exe",
+   "found_by": "tag:mcp",
+   "v1": {
+    "raw": [],
+    "package": [],
+    "expanded": [],
+    "flagged": false,
+    "container": false
+   },
+   "v2": {
+    "raw": [],
+    "package": [],
+    "expanded": [],
+    "flagged": false,
+    "container": false
+   }
+  },
+  "c10d0a0ad2ec32d7dc6dab8e9d06643415935fa6d82fa0b2bbb454753196754a": {
+   "file": "c10d0a0ad2ec32d7dc6dab8e9d06643415935fa6d82fa0b2bbb454753196754a.zip",
+   "size": 5843300,
+   "signature": null,
+   "tags": [
+    "GPT",
+    "zip"
+   ],
+   "file_type": "zip",
+   "found_by": "tag:gpt",
+   "v1": {
+    "raw": [],
+    "package": [],
+    "expanded": [],
+    "flagged": false,
+    "container": true
+   },
+   "v2": {
+    "raw": [],
+    "package": [],
+    "expanded": [],
+    "flagged": false,
+    "container": true
+   }
+  },
+  "c11752e116389754442d17300dca7f3ea668748d495e2307a6a61e1d68b11f96": {
+   "file": "c11752e116389754442d17300dca7f3ea668748d495e2307a6a61e1d68b11f96.zip",
+   "size": 11539001,
+   "signature": null,
+   "tags": [
+    "GPT",
+    "zip"
+   ],
+   "file_type": "zip",
+   "found_by": "tag:gpt",
+   "v1": {
+    "raw": [],
+    "package": [],
+    "expanded": [],
+    "flagged": false,
+    "container": true
+   },
+   "v2": {
+    "raw": [],
+    "package": [],
+    "expanded": [],
+    "flagged": false,
+    "container": true
+   }
+  },
+  "eeff7b96019a65fa4518da67a4bc39e496d3c6f7a327081775140ac8a1ca5b97": {
+   "file": "eeff7b96019a65fa4518da67a4bc39e496d3c6f7a327081775140ac8a1ca5b97.exe",
+   "size": 17920,
+   "signature": null,
+   "tags": [
+    "Beretta",
+    "Clipper",
+    "exe",
+    "MCP",
+    "MIOU",
+    "stealer"
+   ],
+   "file_type": "exe",
+   "found_by": "tag:mcp",
+   "v1": {
+    "raw": [],
+    "package": [],
+    "expanded": [],
+    "flagged": false,
+    "container": false
+   },
+   "v2": {
+    "raw": [],
+    "package": [],
+    "expanded": [],
+    "flagged": false,
+    "container": false
+   }
+  },
+  "ef87beff7c3ea175fd07c35e616a6a0ce3247c3db26a1b3e220ea95ff249a252": {
+   "file": "ef87beff7c3ea175fd07c35e616a6a0ce3247c3db26a1b3e220ea95ff249a252.msi",
+   "size": 5881344,
+   "signature": null,
+   "tags": [
+    "GPT",
+    "msi"
+   ],
+   "file_type": "msi",
+   "found_by": "tag:gpt",
+   "v1": {
+    "raw": [],
+    "package": [],
+    "expanded": [],
+    "flagged": false,
+    "container": false
+   },
+   "v2": {
+    "raw": [],
+    "package": [],
+    "expanded": [],
+    "flagged": false,
+    "container": false
+   }
+  },
+  "f104ef04c4b9982a994defa933eace1e2b80c13f4c69361268c8137db064e706": {
+   "file": "f104ef04c4b9982a994defa933eace1e2b80c13f4c69361268c8137db064e706.zip",
+   "size": 5850568,
+   "signature": null,
+   "tags": [
+    "GPT",
+    "zip"
+   ],
+   "file_type": "zip",
+   "found_by": "tag:gpt",
+   "v1": {
+    "raw": [],
+    "package": [],
+    "expanded": [],
+    "flagged": false,
+    "container": true
+   },
+   "v2": {
+    "raw": [],
+    "package": [],
+    "expanded": [],
+    "flagged": false,
+    "container": true
+   }
+  },
+  "f1bc851839b4594f427c77340a1e388c651ff348ff1d08113cd45c4fcb4a6c38": {
+   "file": "f1bc851839b4594f427c77340a1e388c651ff348ff1d08113cd45c4fcb4a6c38.msi",
+   "size": 12503552,
+   "signature": null,
+   "tags": [
+    "GPT",
+    "msi"
+   ],
+   "file_type": "msi",
+   "found_by": "tag:gpt",
+   "v1": {
+    "raw": [],
+    "package": [],
+    "expanded": [],
+    "flagged": false,
+    "container": false
+   },
+   "v2": {
+    "raw": [],
+    "package": [],
+    "expanded": [],
+    "flagged": false,
+    "container": false
+   }
+  },
+  "f3dd99524ddbfb2f1e42048c7f68e683137fb2fa126ef9a0bf48dbdaa0857278": {
+   "file": "f3dd99524ddbfb2f1e42048c7f68e683137fb2fa126ef9a0bf48dbdaa0857278.py",
+   "size": 549194,
+   "signature": "PythonStealer",
+   "tags": [
+    "deepseek",
+    "github",
+    "py",
+    "Python",
+    "PythonStealer",
+    "script"
+   ],
+   "file_type": "py",
+   "found_by": "tag:deepseek",
+   "v1": {
+    "raw": [],
+    "package": [],
+    "expanded": [],
+    "flagged": false,
+    "container": false
+   },
+   "v2": {
+    "raw": [],
+    "package": [],
+    "expanded": [],
+    "flagged": false,
+    "container": false
+   }
+  },
+  "f6aa66875ede238c0e712e6227bff09c1fa05aa24c1eb6e5c0c9ffa92312e685": {
+   "file": "f6aa66875ede238c0e712e6227bff09c1fa05aa24c1eb6e5c0c9ffa92312e685.msi",
+   "size": 6179840,
+   "signature": null,
+   "tags": [
+    "GPT",
+    "msi"
+   ],
+   "file_type": "msi",
+   "found_by": "tag:gpt",
+   "v1": {
+    "raw": [],
+    "package": [],
+    "expanded": [],
+    "flagged": false,
+    "container": false
+   },
+   "v2": {
+    "raw": [],
+    "package": [],
+    "expanded": [],
+    "flagged": false,
+    "container": false
+   }
+  },
+  "f6d47d223401627eb4978b7582368854d271d6446b3137dac5ce99cb46efd886": {
+   "file": "f6d47d223401627eb4978b7582368854d271d6446b3137dac5ce99cb46efd886.py",
+   "size": 546705,
+   "signature": "PythonStealer",
+   "tags": [
+    "deepseek",
+    "github",
+    "py",
+    "Python",
+    "PythonStealer",
+    "script"
+   ],
+   "file_type": "py",
+   "found_by": "tag:deepseek",
+   "v1": {
+    "raw": [],
+    "package": [],
+    "expanded": [],
+    "flagged": false,
+    "container": false
+   },
+   "v2": {
+    "raw": [],
+    "package": [],
+    "expanded": [],
+    "flagged": false,
+    "container": false
+   }
+  },
+  "fc4109f5dd1d30b65dd60e57dc639ac1d313bfa5241e36e61fbc4aabc1cda482": {
+   "file": "fc4109f5dd1d30b65dd60e57dc639ac1d313bfa5241e36e61fbc4aabc1cda482.elf",
+   "size": 7321596,
+   "signature": null,
+   "tags": [
+    "elf",
+    "Garble",
+    "go",
+    "MCP",
+    "n4d",
+    "NadMesh",
+    "UPX",
+    "worm"
+   ],
+   "file_type": "elf",
+   "found_by": "tag:mcp",
+   "v1": {
+    "raw": [],
+    "package": [],
+    "expanded": [],
+    "flagged": false,
+    "container": false
+   },
+   "v2": {
+    "raw": [],
+    "package": [],
+    "expanded": [],
+    "flagged": false,
+    "container": false
+   }
+  }
+ },
+ "control": {
+  "v1": {
+   "flagged": 0,
+   "n": 151,
+   "per_rule": {}
+  },
+  "v2": {
+   "flagged": 0,
+   "n": 151,
+   "per_rule": {}
+  }
+ },
+ "clean_pe": {
+  "v1": {
+   "flagged": 0,
+   "n": 189,
+   "per_rule": {}
+  },
+  "v2": {
+   "flagged": 0,
+   "n": 189,
+   "per_rule": {}
+  }
+ },
+ "summary": {
+  "n": 36,
+  "v1_flagged": 0,
+  "v2_flagged": 0,
+  "by_family": {
+   "tagged": {
+    "n": 25,
+    "v1": 0,
+    "v2": 0
+   },
+   "Emotet": {
+    "n": 2,
+    "v1": 0,
+    "v2": 0
+   },
+   "PythonStealer": {
+    "n": 9,
+    "v1": 0,
+    "v2": 0
+   }
+  }
+ }
+}

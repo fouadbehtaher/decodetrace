@@ -53,6 +53,8 @@ The evaluation prints the paired primary endpoint first, then the secondary AUC,
 | `PRE-REGISTRATION.md` | hypotheses, decision rule, feature set, model and controls, hashed before arm B ran |
 | `data/` | frozen manifests, `FROZEN.txt` (their hashes), pull log |
 | `results/` | every measured artifact the preprint cites |
+| `detector_eval/` | the hand-written indicator rules measured on the same corpus, the per-class analysis behind the miss, the v2 rules and the held-out evaluation (paper Section 6) |
+| `detector_eval/rules/` | the rule snapshots: v1 as published, and v2 with the missing classes added |
 
 ## Data
 

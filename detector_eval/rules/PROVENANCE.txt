@@ -1,0 +1,6 @@
+repo: https://github.com/fouadbehtaher/llm-malware-hunter
+commit: e756bdda6c9da3d6a3d67afd318013b2ef81278d
+commit_date: 2026-12-05 16:06:38 +0200
+cloned_at: 2026-12-09T05:47:29+02:00
+1166cf11e418e1b76185b33a5feefe6b6e73a5901e8af80d000a730f198eac80  rules/ai_runtime_malware.yar
+93d3c3bad02a902f9c010febdedd7cc1245a2fbfb7a13466d02f81f8deddeef4  rules/llm_malware_sigma.yml

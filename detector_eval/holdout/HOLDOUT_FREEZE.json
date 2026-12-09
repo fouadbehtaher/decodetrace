@@ -1,0 +1,713 @@
+{
+ "created_at": "2026-12-09T03:58:46.552987+00:00",
+ "purpose": "held-out evaluation of the llm-malware-hunter rules; frozen before any sample was downloaded or scanned",
+ "selection_rule": "Metadata-only MalwareBazaar queries, the same query families used to build the frozen corpus. For each query, take the most recent samples by first_seen, at most 100 per query, deduplicated, total cap 40, excluding every hash already in the corpus. No content inspection, no detector output, no scan result informed this list.",
+ "corpus_hashes_excluded": 1427,
+ "queries": [
+  {
+   "kind": "signature",
+   "name": "PromptLock",
+   "status": "ok",
+   "returned": 7,
+   "unseen": 0,
+   "kept": 0
+  },
+  {
+   "kind": "signature",
+   "name": "PromptSpy",
+   "status": "ok",
+   "returned": 6,
+   "unseen": 0,
+   "kept": 0
+  },
+  {
+   "kind": "signature",
+   "name": "CLOSEDQUORUM",
+   "status": "ok",
+   "returned": 6,
+   "unseen": 0,
+   "kept": 0
+  },
+  {
+   "kind": "signature",
+   "name": "LAMEHUG",
+   "status": "no_results",
+   "returned": 0,
+   "unseen": 0,
+   "kept": 0
+  },
+  {
+   "kind": "signature",
+   "name": "PROMPTFLUX",
+   "status": "no_results",
+   "returned": 0,
+   "unseen": 0,
+   "kept": 0
+  },
+  {
+   "kind": "signature",
+   "name": "HONESTCUE",
+   "status": "no_results",
+   "returned": 0,
+   "unseen": 0,
+   "kept": 0
+  },
+  {
+   "kind": "signature",
+   "name": "QuietVault",
+   "status": "no_results",
+   "returned": 0,
+   "unseen": 0,
+   "kept": 0
+  },
+  {
+   "kind": "signature",
+   "name": "FRUITSHELL",
+   "status": "no_results",
+   "returned": 0,
+   "unseen": 0,
+   "kept": 0
+  },
+  {
+   "kind": "signature",
+   "name": "MANTLEMAZE",
+   "status": "no_results",
+   "returned": 0,
+   "unseen": 0,
+   "kept": 0
+  },
+  {
+   "kind": "tag",
+   "name": "ai",
+   "status": "ok",
+   "returned": 6,
+   "unseen": 0,
+   "kept": 0
+  },
+  {
+   "kind": "tag",
+   "name": "llm",
+   "status": "ok",
+   "returned": 1,
+   "unseen": 0,
+   "kept": 0
+  },
+  {
+   "kind": "tag",
+   "name": "ollama",
+   "status": "ok",
+   "returned": 1,
+   "unseen": 0,
+   "kept": 0
+  },
+  {
+   "kind": "tag",
+   "name": "openai",
+   "status": "no_results",
+   "returned": 0,
+   "unseen": 0,
+   "kept": 0
+  },
+  {
+   "kind": "tag",
+   "name": "gemini",
+   "status": "no_results",
+   "returned": 0,
+   "unseen": 0,
+   "kept": 0
+  },
+  {
+   "kind": "tag",
+   "name": "claude",
+   "status": "no_results",
+   "returned": 0,
+   "unseen": 0,
+   "kept": 0
+  },
+  {
+   "kind": "tag",
+   "name": "promptspy",
+   "status": "ok",
+   "returned": 6,
+   "unseen": 0,
+   "kept": 0
+  },
+  {
+   "kind": "tag",
+   "name": "promptlock",
+   "status": "ok",
+   "returned": 7,
+   "unseen": 0,
+   "kept": 0
+  },
+  {
+   "kind": "tag",
+   "name": "ai-agent",
+   "status": "ok",
+   "returned": 1,
+   "unseen": 1,
+   "kept": 1
+  },
+  {
+   "kind": "tag",
+   "name": "chatgpt",
+   "status": "ok",
+   "returned": 1,
+   "unseen": 1,
+   "kept": 1
+  },
+  {
+   "kind": "tag",
+   "name": "deepseek",
+   "status": "ok",
+   "returned": 12,
+   "unseen": 12,
+   "kept": 12
+  },
+  {
+   "kind": "tag",
+   "name": "mcp",
+   "status": "ok",
+   "returned": 6,
+   "unseen": 6,
+   "kept": 6
+  },
+  {
+   "kind": "tag",
+   "name": "gpt",
+   "status": "ok",
+   "returned": 16,
+   "unseen": 16,
+   "kept": 16
+  }
+ ],
+ "selected_count": 36,
+ "selected_hashes_sha256": "57284d19efd636b9425547ef108600b6d771ef59dcd3457f3986f147b6ad4db5",
+ "rules": {
+  "v1": {
+   "file": "ai_runtime_malware.yar",
+   "sha256": "1166cf11e418e1b76185b33a5feefe6b6e73a5901e8af80d000a730f198eac80"
+  },
+  "v2": {
+   "file": "ai_runtime_malware_v2.yar",
+   "sha256": "2f66a9cad921ebaae1ce86626d2878e1b3143e2f608b03313ac23559c35652e5"
+  }
+ },
+ "harness": {
+  "file": "lmh_eval.py",
+  "sha256": "016e7db8d92ccb42c32ec11329a57eba978303bb1906ab11d0e5a13881b9298d"
+ },
+ "selected": [
+  {
+   "sha256": "01750495050a8b17a62a61e607cd3344c771b102f6d46e9e99c313fe266d866e",
+   "signature": null,
+   "tags": [
+    "GPT",
+    "pw-999",
+    "rar"
+   ],
+   "file_type": "rar",
+   "file_name": "ChatGPT4.rar",
+   "first_seen": "2023-06-03 02:28:02",
+   "found_by": "tag:gpt"
+  },
+  {
+   "sha256": "0bfa57b1afc0367ae7663b769bcaacf6d4d59c802a011dd9c11811409a36e342",
+   "signature": null,
+   "tags": [
+    "GPT",
+    "msi"
+   ],
+   "file_type": "msi",
+   "file_name": "AI Verification Tool.msi",
+   "first_seen": "2023-09-22 03:25:09",
+   "found_by": "tag:gpt"
+  },
+  {
+   "sha256": "113258b322be3865bb1476d100c92d7381c522f8737d2f5fe26e2fbdc5088616",
+   "signature": null,
+   "tags": [
+    "GPT",
+    "pw-888",
+    "rar"
+   ],
+   "file_type": "rar",
+   "file_name": "Google Ai Setup.rar",
+   "first_seen": "2023-07-14 16:29:01",
+   "found_by": "tag:gpt"
+  },
+  {
+   "sha256": "2fb6bac367ec786379760f390302ecfb48a9e859edce5ffa9a6d2a72d782aed3",
+   "signature": null,
+   "tags": [
+    "GPT",
+    "pw-888",
+    "rar"
+   ],
+   "file_type": "rar",
+   "file_name": "ChatGPT4 V2.rar",
+   "first_seen": "2023-06-24 01:20:53",
+   "found_by": "tag:gpt"
+  },
+  {
+   "sha256": "2fc949e23c1f908288f59ee5f760cb3d7634bb1cb473072916eb770c69c553d5",
+   "signature": null,
+   "tags": [
+    "exe",
+    "GPT",
+    "signed"
+   ],
+   "file_type": "exe",
+   "file_name": "ChatGPT4.exe",
+   "first_seen": "2023-06-03 02:28:41",
+   "found_by": "tag:gpt"
+  },
+  {
+   "sha256": "454e9baffc5051ebadbee3026d4b1d64fbb613140dfa0859f3a3d4b790509153",
+   "signature": null,
+   "tags": [
+    "chatgpt",
+    "gz"
+   ],
+   "file_type": "gz",
+   "file_name": "ChatGPT-OpenAI-.Full..-15.6.14576483US-ggde3468W45sdrc-setup.gz",
+   "first_seen": "2023-02-23 08:05:11",
+   "found_by": "tag:chatgpt"
+  },
+  {
+   "sha256": "4676bcd66adef10310c42e6c812e9dfe5a6a2de497cbec0cb95b5d1b8b3f66c9",
+   "signature": null,
+   "tags": [
+    "elf",
+    "Garble",
+    "go",
+    "MCP",
+    "n4d",
+    "NadMesh",
+    "UPX",
+    "worm"
+   ],
+   "file_type": "elf",
+   "file_name": "n4d_agent_jul17.elf",
+   "first_seen": "2026-07-18 17:24:14",
+   "found_by": "tag:mcp"
+  },
+  {
+   "sha256": "4dfb2a5c08058eab6efff6d3bed91d67f781312ff0be64d51d70bb39f61f93c9",
+   "signature": null,
+   "tags": [
+    "GPT",
+    "zip"
+   ],
+   "file_type": "zip",
+   "file_name": "ChatGPT4.1_Setup.zip",
+   "first_seen": "2023-06-07 03:10:39",
+   "found_by": "tag:gpt"
+  },
+  {
+   "sha256": "5396c6c41584959beea2b5058c5e90d776d2908fbdfaeb08cda924c00b9bd9db",
+   "signature": null,
+   "tags": [
+    "GPT",
+    "msi",
+    "signed"
+   ],
+   "file_type": "msi",
+   "file_name": "ChatGPT4 V2.msi",
+   "first_seen": "2023-06-24 01:21:48",
+   "found_by": "tag:gpt"
+  },
+  {
+   "sha256": "5749e40b4bb4dd5c0a4b752e5894c1b28238bdef0c851bfcefcbfbf7d3ce7cb7",
+   "signature": null,
+   "tags": [
+    "GPT",
+    "msi"
+   ],
+   "file_type": "msi",
+   "file_name": "ChatGPT4 Setup.msi",
+   "first_seen": "2023-06-07 03:11:33",
+   "found_by": "tag:gpt"
+  },
+  {
+   "sha256": "5b1280ee7a367e40f824d779c603ff222c35148d41c1b5ce1482623c6b1624be",
+   "signature": null,
+   "tags": [
+    "GPT",
+    "msi"
+   ],
+   "file_type": "msi",
+   "file_name": "Bard AI.msi",
+   "first_seen": "2023-06-07 03:42:08",
+   "found_by": "tag:gpt"
+  },
+  {
+   "sha256": "5ce53eeac3aedcfaf5b593b53a53f59217f880331413f3da30b6966b25f1e4df",
+   "signature": "Emotet",
+   "tags": [
+    "Beretta",
+    "Clipper",
+    "Emotet",
+    "exe",
+    "MCP",
+    "MIOU",
+    "stealer"
+   ],
+   "file_type": "exe",
+   "file_name": "stage4_loader.bin",
+   "first_seen": "2026-11-26 10:24:17",
+   "found_by": "tag:mcp"
+  },
+  {
+   "sha256": "5e86690eda5da11ff95e7264f1a9337c3c3194605bb29a1798a16cad8accc433",
+   "signature": "PythonStealer",
+   "tags": [
+    "deepseek",
+    "github",
+    "py",
+    "Python",
+    "PythonStealer",
+    "script"
+   ],
+   "file_type": "py",
+   "file_name": "python.py",
+   "first_seen": "2025-02-16 06:58:43",
+   "found_by": "tag:deepseek"
+  },
+  {
+   "sha256": "707e89148589beeb0d1602cc080ae609bc4203b0fd074e80bf8f23159588c0ee",
+   "signature": "Emotet",
+   "tags": [
+    "Beretta",
+    "Clipper",
+    "Emotet",
+    "exe",
+    "MCP",
+    "MIOU",
+    "stealer"
+   ],
+   "file_type": "exe",
+   "file_name": "stage3_taskhostw_pe.bin",
+   "first_seen": "2026-11-26 10:24:11",
+   "found_by": "tag:mcp"
+  },
+  {
+   "sha256": "74a3e7e6b4847394bc961d6e34c816a9ea2ecfe570d4e28bd555557c62dd380b",
+   "signature": null,
+   "tags": [
+    "GPT",
+    "pw-888",
+    "rar"
+   ],
+   "file_type": "rar",
+   "file_name": "GoogleAI Setup.rar",
+   "first_seen": "2023-06-19 10:53:48",
+   "found_by": "tag:gpt"
+  },
+  {
+   "sha256": "7977f46c0eee7707685f53903e91415ff514c4a5e230ae9da7c4bbc13f2db6c3",
+   "signature": null,
+   "tags": [
+    "deepseek",
+    "exe",
+    "malware"
+   ],
+   "file_type": "exe",
+   "file_name": "DeepSeek.Setup.1.0.0.exe",
+   "first_seen": "2025-02-11 09:09:01",
+   "found_by": "tag:deepseek"
+  },
+  {
+   "sha256": "7f2b10f2837c9c9a9b8b9f8a14f620618a019fb037ffb1681b923f0fb34104d5",
+   "signature": null,
+   "tags": [
+    "ai-agent",
+    "claude-hooks",
+    "exfiltration",
+    "gz",
+    "npm",
+    "supply-chain"
+   ],
+   "file_type": "gz",
+   "file_name": "npm_the_matrix_ai_premium_1.3.3.tgz",
+   "first_seen": "2026-04-04 11:13:21",
+   "found_by": "tag:ai-agent"
+  },
+  {
+   "sha256": "8e615f192dbbb13f51df1e2fdc0a1d31912d0936c83c189b6721d690322d90b9",
+   "signature": "PythonStealer",
+   "tags": [
+    "deepseek",
+    "github",
+    "py",
+    "Python",
+    "PythonStealer",
+    "script"
+   ],
+   "file_type": "py",
+   "file_name": "python.py",
+   "first_seen": "2025-02-16 07:02:44",
+   "found_by": "tag:deepseek"
+  },
+  {
+   "sha256": "9289ee078423be8aea6146d18a72c1adb10938b3c83d832f81624fd1249896ec",
+   "signature": null,
+   "tags": [
+    "android",
+    "apk",
+    "deepseek",
+    "malware",
+    "signed"
+   ],
+   "file_type": "apk",
+   "file_name": "deepseek.apk",
+   "first_seen": "2025-02-11 09:09:48",
+   "found_by": "tag:deepseek"
+  },
+  {
+   "sha256": "934f87fdc0aa5bfdf4b572a7fd56e4e139fe1974396d1bbb09d2c222bdb838a0",
+   "signature": null,
+   "tags": [
+    "deepseek",
+    "exe"
+   ],
+   "file_type": "exe",
+   "file_name": "f_00000b",
+   "first_seen": "2025-01-28 22:02:06",
+   "found_by": "tag:deepseek"
+  },
+  {
+   "sha256": "9721cc04c48e4aa59557c75d1212d1c56bfd3481ee0f75662f77d2929ad5ca01",
+   "signature": "PythonStealer",
+   "tags": [
+    "deepseek",
+    "github",
+    "py",
+    "Python",
+    "PythonStealer",
+    "script"
+   ],
+   "file_type": "py",
+   "file_name": "python.py",
+   "first_seen": "2025-02-16 07:01:35",
+   "found_by": "tag:deepseek"
+  },
+  {
+   "sha256": "9d09a10bfa2aeb89aba5e20e88fb4fc1f56392d859d0592db66221a9f00000c4",
+   "signature": "PythonStealer",
+   "tags": [
+    "deepseek",
+    "exe",
+    "github",
+    "PythonStealerDownloader",
+    "StealerDownloader"
+   ],
+   "file_type": "exe",
+   "file_name": "Bind.exe",
+   "first_seen": "2025-02-16 07:06:35",
+   "found_by": "tag:deepseek"
+  },
+  {
+   "sha256": "a20cbb7c7ded45a0dbd523495d13f3dc4e5e93c8cbac5c0c562df7c00824be6d",
+   "signature": "PythonStealer",
+   "tags": [
+    "deepseek",
+    "github",
+    "py",
+    "Python",
+    "PythonStealer",
+    "script"
+   ],
+   "file_type": "py",
+   "file_name": "python.py",
+   "first_seen": "2025-02-16 07:03:50",
+   "found_by": "tag:deepseek"
+  },
+  {
+   "sha256": "a573fbc50dfba297c93ee3e69b17345341c6c455d8f04dd712720f36e6f331dd",
+   "signature": "PythonStealer",
+   "tags": [
+    "deepseek",
+    "github",
+    "py",
+    "Python",
+    "PythonStealer",
+    "script"
+   ],
+   "file_type": "py",
+   "file_name": "decode_python.py",
+   "first_seen": "2025-02-16 06:57:10",
+   "found_by": "tag:deepseek"
+  },
+  {
+   "sha256": "b50d3dc8f2c4e0aa5baf94cd7e5f9325129a4ea98cbe5813db546472c9643c23",
+   "signature": "PythonStealer",
+   "tags": [
+    "deepseek",
+    "github",
+    "py",
+    "Python",
+    "PythonStealer",
+    "script"
+   ],
+   "file_type": "py",
+   "file_name": "python.py",
+   "first_seen": "2025-02-16 07:00:24",
+   "found_by": "tag:deepseek"
+  },
+  {
+   "sha256": "b6abbfece488080e23f5498ecf006ec02de9fa98b74ce3c385c53a0696ec0e0c",
+   "signature": null,
+   "tags": [
+    "Beretta",
+    "Clipper",
+    "exe",
+    "MCP",
+    "MIOU",
+    "stealer"
+   ],
+   "file_type": "exe",
+   "file_name": "clipper_msedgeview.dll.bin",
+   "first_seen": "2026-11-26 10:24:46",
+   "found_by": "tag:mcp"
+  },
+  {
+   "sha256": "c10d0a0ad2ec32d7dc6dab8e9d06643415935fa6d82fa0b2bbb454753196754a",
+   "signature": null,
+   "tags": [
+    "GPT",
+    "zip"
+   ],
+   "file_type": "zip",
+   "file_name": "ChatGPT4_4.0_setup.zip",
+   "first_seen": "2023-06-02 02:01:38",
+   "found_by": "tag:gpt"
+  },
+  {
+   "sha256": "c11752e116389754442d17300dca7f3ea668748d495e2307a6a61e1d68b11f96",
+   "signature": null,
+   "tags": [
+    "GPT",
+    "zip"
+   ],
+   "file_type": "zip",
+   "file_name": "ChatGPT-4.zip",
+   "first_seen": "2023-05-14 12:59:20",
+   "found_by": "tag:gpt"
+  },
+  {
+   "sha256": "eeff7b96019a65fa4518da67a4bc39e496d3c6f7a327081775140ac8a1ca5b97",
+   "signature": null,
+   "tags": [
+    "Beretta",
+    "Clipper",
+    "exe",
+    "MCP",
+    "MIOU",
+    "stealer"
+   ],
+   "file_type": "exe",
+   "file_name": "beretta_chrome_helper.dll.bin",
+   "first_seen": "2026-11-26 10:24:40",
+   "found_by": "tag:mcp"
+  },
+  {
+   "sha256": "ef87beff7c3ea175fd07c35e616a6a0ce3247c3db26a1b3e220ea95ff249a252",
+   "signature": null,
+   "tags": [
+    "GPT",
+    "msi"
+   ],
+   "file_type": "msi",
+   "file_name": "Setup.msi",
+   "first_seen": "2023-07-14 16:30:10",
+   "found_by": "tag:gpt"
+  },
+  {
+   "sha256": "f104ef04c4b9982a994defa933eace1e2b80c13f4c69361268c8137db064e706",
+   "signature": null,
+   "tags": [
+    "GPT",
+    "zip"
+   ],
+   "file_type": "zip",
+   "file_name": "Bard_AI.zip",
+   "first_seen": "2023-06-07 03:41:30",
+   "found_by": "tag:gpt"
+  },
+  {
+   "sha256": "f1bc851839b4594f427c77340a1e388c651ff348ff1d08113cd45c4fcb4a6c38",
+   "signature": null,
+   "tags": [
+    "GPT",
+    "msi"
+   ],
+   "file_type": "msi",
+   "file_name": "ChatGPT4.msi",
+   "first_seen": "2023-05-14 12:59:59",
+   "found_by": "tag:gpt"
+  },
+  {
+   "sha256": "f3dd99524ddbfb2f1e42048c7f68e683137fb2fa126ef9a0bf48dbdaa0857278",
+   "signature": "PythonStealer",
+   "tags": [
+    "deepseek",
+    "github",
+    "py",
+    "Python",
+    "PythonStealer",
+    "script"
+   ],
+   "file_type": "py",
+   "file_name": "python.py",
+   "first_seen": "2025-02-16 07:04:55",
+   "found_by": "tag:deepseek"
+  },
+  {
+   "sha256": "f6aa66875ede238c0e712e6227bff09c1fa05aa24c1eb6e5c0c9ffa92312e685",
+   "signature": null,
+   "tags": [
+    "GPT",
+    "msi"
+   ],
+   "file_type": "msi",
+   "file_name": "ChatGPT4 4.0 setup.msi",
+   "first_seen": "2023-06-02 02:02:28",
+   "found_by": "tag:gpt"
+  },
+  {
+   "sha256": "f6d47d223401627eb4978b7582368854d271d6446b3137dac5ce99cb46efd886",
+   "signature": "PythonStealer",
+   "tags": [
+    "deepseek",
+    "github",
+    "py",
+    "Python",
+    "PythonStealer",
+    "script"
+   ],
+   "file_type": "py",
+   "file_name": "python.py",
+   "first_seen": "2025-02-16 06:55:12",
+   "found_by": "tag:deepseek"
+  },
+  {
+   "sha256": "fc4109f5dd1d30b65dd60e57dc639ac1d313bfa5241e36e61fbc4aabc1cda482",
+   "signature": null,
+   "tags": [
+    "elf",
+    "Garble",
+    "go",
+    "MCP",
+    "n4d",
+    "NadMesh",
+    "UPX",
+    "worm"
+   ],
+   "file_type": "elf",
+   "file_name": "n4d_agent_jul10.elf",
+   "first_seen": "2026-07-18 17:24:00",
+   "found_by": "tag:mcp"
+  }
+ ]
+}

@@ -1,0 +1,798 @@
+{
+ "01750495050a8b17a62a61e607cd3344c771b102f6d46e9e99c313fe266d866e": {
+  "file": "01750495050a8b17a62a61e607cd3344c771b102f6d46e9e99c313fe266d866e.rar",
+  "signature": null,
+  "tags": [
+   "GPT",
+   "pw-999",
+   "rar"
+  ],
+  "n_targets": 1,
+  "targets": [
+   {
+    "name": "01750495050a8b17a62a61e607cd3344c771b102f6d46e9e99c313fe266d866e.rar",
+    "cairn": [
+     "T1_AI_Brand_PE_Resource"
+    ],
+    "v2": []
+   }
+  ]
+ },
+ "0bfa57b1afc0367ae7663b769bcaacf6d4d59c802a011dd9c11811409a36e342": {
+  "file": "0bfa57b1afc0367ae7663b769bcaacf6d4d59c802a011dd9c11811409a36e342.msi",
+  "signature": null,
+  "tags": [
+   "GPT",
+   "msi"
+  ],
+  "n_targets": 1,
+  "targets": []
+ },
+ "113258b322be3865bb1476d100c92d7381c522f8737d2f5fe26e2fbdc5088616": {
+  "file": "113258b322be3865bb1476d100c92d7381c522f8737d2f5fe26e2fbdc5088616.rar",
+  "signature": null,
+  "tags": [
+   "GPT",
+   "pw-888",
+   "rar"
+  ],
+  "n_targets": 1,
+  "targets": [
+   {
+    "name": "113258b322be3865bb1476d100c92d7381c522f8737d2f5fe26e2fbdc5088616.rar",
+    "cairn": [
+     "T1_LLM_API_Key_Hardcoded"
+    ],
+    "v2": []
+   }
+  ]
+ },
+ "2fb6bac367ec786379760f390302ecfb48a9e859edce5ffa9a6d2a72d782aed3": {
+  "file": "2fb6bac367ec786379760f390302ecfb48a9e859edce5ffa9a6d2a72d782aed3.rar",
+  "signature": null,
+  "tags": [
+   "GPT",
+   "pw-888",
+   "rar"
+  ],
+  "n_targets": 1,
+  "targets": [
+   {
+    "name": "2fb6bac367ec786379760f390302ecfb48a9e859edce5ffa9a6d2a72d782aed3.rar",
+    "cairn": [
+     "T1_AI_Brand_PE_Resource"
+    ],
+    "v2": []
+   }
+  ]
+ },
+ "2fc949e23c1f908288f59ee5f760cb3d7634bb1cb473072916eb770c69c553d5": {
+  "file": "2fc949e23c1f908288f59ee5f760cb3d7634bb1cb473072916eb770c69c553d5.exe",
+  "signature": null,
+  "tags": [
+   "exe",
+   "GPT",
+   "signed"
+  ],
+  "n_targets": 37,
+  "targets": [
+   {
+    "name": "2fc949e23c1f908288f59ee5f760cb3d7634bb1cb473072916eb770c69c553d5.exe",
+    "cairn": [
+     "T1_AI_Brand_PE_Resource"
+    ],
+    "v2": []
+   },
+   {
+    "name": "CERTIFICATE",
+    "cairn": [
+     "T1_AI_Brand_PE_Resource"
+    ],
+    "v2": []
+   }
+  ]
+ },
+ "454e9baffc5051ebadbee3026d4b1d64fbb613140dfa0859f3a3d4b790509153": {
+  "file": "454e9baffc5051ebadbee3026d4b1d64fbb613140dfa0859f3a3d4b790509153.gz",
+  "signature": null,
+  "tags": [
+   "chatgpt",
+   "gz"
+  ],
+  "n_targets": 2,
+  "targets": [
+   {
+    "name": "454e9baffc5051ebadbee3026d4b1d64fbb613140dfa0859f3a3d4b790509153.gz",
+    "cairn": [
+     "T1_AI_Brand_PE_Resource",
+     "T1_LLM_API_Key_Hardcoded"
+    ],
+    "v2": []
+   },
+   {
+    "name": "ChatGPT-OpenAI-.Full..-15.6.14576483US-ggde3468W45sdrc-setup.exe",
+    "cairn": [
+     "T1_LLM_API_Key_Hardcoded",
+     "T1_Prompt_Residue",
+     "T1_Tool_Call_Syntax",
+     "T3_GUARDBREAKER_VBS_Anti_AI_Guardrail_Trigger"
+    ],
+    "v2": []
+   }
+  ]
+ },
+ "4676bcd66adef10310c42e6c812e9dfe5a6a2de497cbec0cb95b5d1b8b3f66c9": {
+  "file": "4676bcd66adef10310c42e6c812e9dfe5a6a2de497cbec0cb95b5d1b8b3f66c9.elf",
+  "signature": null,
+  "tags": [
+   "elf",
+   "Garble",
+   "go",
+   "MCP",
+   "n4d",
+   "NadMesh",
+   "UPX",
+   "worm"
+  ],
+  "n_targets": 1,
+  "targets": [
+   {
+    "name": "4676bcd66adef10310c42e6c812e9dfe5a6a2de497cbec0cb95b5d1b8b3f66c9.elf",
+    "cairn": [
+     "T1_Local_Model_Runtime"
+    ],
+    "v2": []
+   }
+  ]
+ },
+ "4dfb2a5c08058eab6efff6d3bed91d67f781312ff0be64d51d70bb39f61f93c9": {
+  "file": "4dfb2a5c08058eab6efff6d3bed91d67f781312ff0be64d51d70bb39f61f93c9.zip",
+  "signature": null,
+  "tags": [
+   "GPT",
+   "zip"
+  ],
+  "n_targets": 2,
+  "targets": [
+   {
+    "name": "4dfb2a5c08058eab6efff6d3bed91d67f781312ff0be64d51d70bb39f61f93c9.zip",
+    "cairn": [
+     "T1_AI_Brand_PE_Resource",
+     "T1_LLM_API_Key_Hardcoded"
+    ],
+    "v2": []
+   },
+   {
+    "name": "ChatGPT4 Setup.msi",
+    "cairn": [
+     "T1_LLM_API_Key_Hardcoded"
+    ],
+    "v2": []
+   }
+  ]
+ },
+ "5396c6c41584959beea2b5058c5e90d776d2908fbdfaeb08cda924c00b9bd9db": {
+  "file": "5396c6c41584959beea2b5058c5e90d776d2908fbdfaeb08cda924c00b9bd9db.msi",
+  "signature": null,
+  "tags": [
+   "GPT",
+   "msi",
+   "signed"
+  ],
+  "n_targets": 55,
+  "targets": [
+   {
+    "name": "5396c6c41584959beea2b5058c5e90d776d2908fbdfaeb08cda924c00b9bd9db.msi",
+    "cairn": [
+     "T1_AI_Brand_PE_Resource",
+     "T1_Prompt_Residue"
+    ],
+    "v2": []
+   },
+   {
+    "name": "[5]SummaryInformation",
+    "cairn": [
+     "T1_AI_Brand_PE_Resource"
+    ],
+    "v2": []
+   },
+   {
+    "name": "!_StringData",
+    "cairn": [
+     "T1_AI_Brand_PE_Resource",
+     "T1_Prompt_Residue"
+    ],
+    "v2": []
+   }
+  ]
+ },
+ "5749e40b4bb4dd5c0a4b752e5894c1b28238bdef0c851bfcefcbfbf7d3ce7cb7": {
+  "file": "5749e40b4bb4dd5c0a4b752e5894c1b28238bdef0c851bfcefcbfbf7d3ce7cb7.msi",
+  "signature": null,
+  "tags": [
+   "GPT",
+   "msi"
+  ],
+  "n_targets": 38,
+  "targets": [
+   {
+    "name": "5749e40b4bb4dd5c0a4b752e5894c1b28238bdef0c851bfcefcbfbf7d3ce7cb7.msi",
+    "cairn": [
+     "T1_LLM_API_Key_Hardcoded"
+    ],
+    "v2": []
+   },
+   {
+    "name": "_C3B22496CE2664E9ECB8A670CF6D1B06",
+    "cairn": [
+     "T1_LLM_API_Key_Hardcoded"
+    ],
+    "v2": []
+   }
+  ]
+ },
+ "5b1280ee7a367e40f824d779c603ff222c35148d41c1b5ce1482623c6b1624be": {
+  "file": "5b1280ee7a367e40f824d779c603ff222c35148d41c1b5ce1482623c6b1624be.msi",
+  "signature": null,
+  "tags": [
+   "GPT",
+   "msi"
+  ],
+  "n_targets": 38,
+  "targets": [
+   {
+    "name": "5b1280ee7a367e40f824d779c603ff222c35148d41c1b5ce1482623c6b1624be.msi",
+    "cairn": [
+     "T1_LLM_API_Key_Hardcoded"
+    ],
+    "v2": []
+   },
+   {
+    "name": "_555FCC29756575675E97815E72E871A6",
+    "cairn": [
+     "T1_LLM_API_Key_Hardcoded"
+    ],
+    "v2": []
+   }
+  ]
+ },
+ "5ce53eeac3aedcfaf5b593b53a53f59217f880331413f3da30b6966b25f1e4df": {
+  "file": "5ce53eeac3aedcfaf5b593b53a53f59217f880331413f3da30b6966b25f1e4df.exe",
+  "signature": "Emotet",
+  "tags": [
+   "Beretta",
+   "Clipper",
+   "Emotet",
+   "exe",
+   "MCP",
+   "MIOU",
+   "stealer"
+  ],
+  "n_targets": 6,
+  "targets": []
+ },
+ "5e86690eda5da11ff95e7264f1a9337c3c3194605bb29a1798a16cad8accc433": {
+  "file": "5e86690eda5da11ff95e7264f1a9337c3c3194605bb29a1798a16cad8accc433.py",
+  "signature": "PythonStealer",
+  "tags": [
+   "deepseek",
+   "github",
+   "py",
+   "Python",
+   "PythonStealer",
+   "script"
+  ],
+  "n_targets": 1,
+  "targets": []
+ },
+ "707e89148589beeb0d1602cc080ae609bc4203b0fd074e80bf8f23159588c0ee": {
+  "file": "707e89148589beeb0d1602cc080ae609bc4203b0fd074e80bf8f23159588c0ee.exe",
+  "signature": "Emotet",
+  "tags": [
+   "Beretta",
+   "Clipper",
+   "Emotet",
+   "exe",
+   "MCP",
+   "MIOU",
+   "stealer"
+  ],
+  "n_targets": 7,
+  "targets": [
+   {
+    "name": "707e89148589beeb0d1602cc080ae609bc4203b0fd074e80bf8f23159588c0ee.exe",
+    "cairn": [
+     "T1_LLM_API_Key_Hardcoded"
+    ],
+    "v2": []
+   },
+   {
+    "name": ".rdata",
+    "cairn": [
+     "T1_LLM_API_Key_Hardcoded"
+    ],
+    "v2": []
+   }
+  ]
+ },
+ "74a3e7e6b4847394bc961d6e34c816a9ea2ecfe570d4e28bd555557c62dd380b": {
+  "file": "74a3e7e6b4847394bc961d6e34c816a9ea2ecfe570d4e28bd555557c62dd380b.rar",
+  "signature": null,
+  "tags": [
+   "GPT",
+   "pw-888",
+   "rar"
+  ],
+  "n_targets": 1,
+  "targets": []
+ },
+ "7977f46c0eee7707685f53903e91415ff514c4a5e230ae9da7c4bbc13f2db6c3": {
+  "file": "7977f46c0eee7707685f53903e91415ff514c4a5e230ae9da7c4bbc13f2db6c3.exe",
+  "signature": null,
+  "tags": [
+   "deepseek",
+   "exe",
+   "malware"
+  ],
+  "n_targets": 9,
+  "targets": [
+   {
+    "name": "7977f46c0eee7707685f53903e91415ff514c4a5e230ae9da7c4bbc13f2db6c3.exe",
+    "cairn": [
+     "T1_LLM_API_Key_Hardcoded"
+    ],
+    "v2": []
+   },
+   {
+    "name": "$PLUGINSDIR/app-64.7z",
+    "cairn": [
+     "T1_LLM_API_Key_Hardcoded"
+    ],
+    "v2": []
+   }
+  ]
+ },
+ "7f2b10f2837c9c9a9b8b9f8a14f620618a019fb037ffb1681b923f0fb34104d5": {
+  "file": "7f2b10f2837c9c9a9b8b9f8a14f620618a019fb037ffb1681b923f0fb34104d5.gz",
+  "signature": null,
+  "tags": [
+   "ai-agent",
+   "claude-hooks",
+   "exfiltration",
+   "gz",
+   "npm",
+   "supply-chain"
+  ],
+  "n_targets": 2,
+  "targets": [
+   {
+    "name": "7f2b10f2837c9c9a9b8b9f8a14f620618a019fb037ffb1681b923f0fb34104d5",
+    "cairn": [
+     "T1_AI_Brand_PE_Resource",
+     "T1_LLM_API_Endpoint",
+     "T1_Local_Model_Runtime",
+     "T1_Orchestration_Terms",
+     "T1_Prompt_Residue",
+     "T1_Tool_Call_Syntax",
+     "T2_Agentic_Offensive_Tasking",
+     "T2_Discord_C2_Webhook",
+     "T2_Local_Inference_Persistence",
+     "T2_MCP_Client_Endpoint_PE",
+     "T2_Multi_Model_Provider_Cooccurrence"
+    ],
+    "v2": [
+     "MALW_PromptLock_Indicators"
+    ]
+   }
+  ]
+ },
+ "8e615f192dbbb13f51df1e2fdc0a1d31912d0936c83c189b6721d690322d90b9": {
+  "file": "8e615f192dbbb13f51df1e2fdc0a1d31912d0936c83c189b6721d690322d90b9.py",
+  "signature": "PythonStealer",
+  "tags": [
+   "deepseek",
+   "github",
+   "py",
+   "Python",
+   "PythonStealer",
+   "script"
+  ],
+  "n_targets": 1,
+  "targets": []
+ },
+ "9289ee078423be8aea6146d18a72c1adb10938b3c83d832f81624fd1249896ec": {
+  "file": "9289ee078423be8aea6146d18a72c1adb10938b3c83d832f81624fd1249896ec.apk",
+  "signature": null,
+  "tags": [
+   "android",
+   "apk",
+   "deepseek",
+   "malware",
+   "signed"
+  ],
+  "n_targets": 599,
+  "targets": [
+   {
+    "name": "9289ee078423be8aea6146d18a72c1adb10938b3c83d832f81624fd1249896ec.apk",
+    "cairn": [
+     "T1_LLM_API_Key_Hardcoded",
+     "T1_Prompt_Residue"
+    ],
+    "v2": []
+   },
+   {
+    "name": "classes.dex",
+    "cairn": [
+     "T1_LLM_API_Key_Hardcoded",
+     "T1_Prompt_Residue"
+    ],
+    "v2": []
+   },
+   {
+    "name": "resources.arsc",
+    "cairn": [
+     "T1_Prompt_Residue"
+    ],
+    "v2": []
+   },
+   {
+    "name": "classes2.dex",
+    "cairn": [
+     "T3_GUARDBREAKER_VBS_Anti_AI_Guardrail_Trigger"
+    ],
+    "v2": []
+   },
+   {
+    "name": "lib/arm64-v8a/libc++_shared.so",
+    "cairn": [
+     "T1_LLM_API_Key_Hardcoded"
+    ],
+    "v2": []
+   },
+   {
+    "name": "assets/fonts/latinmodern-math.otf",
+    "cairn": [
+     "T1_LLM_API_Key_Hardcoded"
+    ],
+    "v2": []
+   },
+   {
+    "name": "META-INF/androidx/annotation/annotation/LICENSE.txt",
+    "cairn": [
+     "T1_Prompt_Residue"
+    ],
+    "v2": []
+   }
+  ]
+ },
+ "934f87fdc0aa5bfdf4b572a7fd56e4e139fe1974396d1bbb09d2c222bdb838a0": {
+  "file": "934f87fdc0aa5bfdf4b572a7fd56e4e139fe1974396d1bbb09d2c222bdb838a0.exe",
+  "signature": null,
+  "tags": [
+   "deepseek",
+   "exe"
+  ],
+  "n_targets": 1,
+  "targets": []
+ },
+ "9721cc04c48e4aa59557c75d1212d1c56bfd3481ee0f75662f77d2929ad5ca01": {
+  "file": "9721cc04c48e4aa59557c75d1212d1c56bfd3481ee0f75662f77d2929ad5ca01.py",
+  "signature": "PythonStealer",
+  "tags": [
+   "deepseek",
+   "github",
+   "py",
+   "Python",
+   "PythonStealer",
+   "script"
+  ],
+  "n_targets": 1,
+  "targets": []
+ },
+ "9d09a10bfa2aeb89aba5e20e88fb4fc1f56392d859d0592db66221a9f00000c4": {
+  "file": "9d09a10bfa2aeb89aba5e20e88fb4fc1f56392d859d0592db66221a9f00000c4.exe",
+  "signature": "PythonStealer",
+  "tags": [
+   "deepseek",
+   "exe",
+   "github",
+   "PythonStealerDownloader",
+   "StealerDownloader"
+  ],
+  "n_targets": 5,
+  "targets": []
+ },
+ "a20cbb7c7ded45a0dbd523495d13f3dc4e5e93c8cbac5c0c562df7c00824be6d": {
+  "file": "a20cbb7c7ded45a0dbd523495d13f3dc4e5e93c8cbac5c0c562df7c00824be6d.py",
+  "signature": "PythonStealer",
+  "tags": [
+   "deepseek",
+   "github",
+   "py",
+   "Python",
+   "PythonStealer",
+   "script"
+  ],
+  "n_targets": 1,
+  "targets": []
+ },
+ "a573fbc50dfba297c93ee3e69b17345341c6c455d8f04dd712720f36e6f331dd": {
+  "file": "a573fbc50dfba297c93ee3e69b17345341c6c455d8f04dd712720f36e6f331dd.py",
+  "signature": "PythonStealer",
+  "tags": [
+   "deepseek",
+   "github",
+   "py",
+   "Python",
+   "PythonStealer",
+   "script"
+  ],
+  "n_targets": 1,
+  "targets": []
+ },
+ "b50d3dc8f2c4e0aa5baf94cd7e5f9325129a4ea98cbe5813db546472c9643c23": {
+  "file": "b50d3dc8f2c4e0aa5baf94cd7e5f9325129a4ea98cbe5813db546472c9643c23.py",
+  "signature": "PythonStealer",
+  "tags": [
+   "deepseek",
+   "github",
+   "py",
+   "Python",
+   "PythonStealer",
+   "script"
+  ],
+  "n_targets": 1,
+  "targets": []
+ },
+ "b6abbfece488080e23f5498ecf006ec02de9fa98b74ce3c385c53a0696ec0e0c": {
+  "file": "b6abbfece488080e23f5498ecf006ec02de9fa98b74ce3c385c53a0696ec0e0c.exe",
+  "signature": null,
+  "tags": [
+   "Beretta",
+   "Clipper",
+   "exe",
+   "MCP",
+   "MIOU",
+   "stealer"
+  ],
+  "n_targets": 7,
+  "targets": []
+ },
+ "c10d0a0ad2ec32d7dc6dab8e9d06643415935fa6d82fa0b2bbb454753196754a": {
+  "file": "c10d0a0ad2ec32d7dc6dab8e9d06643415935fa6d82fa0b2bbb454753196754a.zip",
+  "signature": null,
+  "tags": [
+   "GPT",
+   "zip"
+  ],
+  "n_targets": 2,
+  "targets": [
+   {
+    "name": "c10d0a0ad2ec32d7dc6dab8e9d06643415935fa6d82fa0b2bbb454753196754a.zip",
+    "cairn": [
+     "T1_AI_Brand_PE_Resource",
+     "T1_LLM_API_Key_Hardcoded"
+    ],
+    "v2": []
+   },
+   {
+    "name": "ChatGPT4 4.0 setup.msi",
+    "cairn": [
+     "T1_LLM_API_Key_Hardcoded"
+    ],
+    "v2": []
+   }
+  ]
+ },
+ "c11752e116389754442d17300dca7f3ea668748d495e2307a6a61e1d68b11f96": {
+  "file": "c11752e116389754442d17300dca7f3ea668748d495e2307a6a61e1d68b11f96.zip",
+  "signature": null,
+  "tags": [
+   "GPT",
+   "zip"
+  ],
+  "n_targets": 2,
+  "targets": [
+   {
+    "name": "c11752e116389754442d17300dca7f3ea668748d495e2307a6a61e1d68b11f96.zip",
+    "cairn": [
+     "T1_AI_Brand_PE_Resource",
+     "T1_LLM_API_Key_Hardcoded"
+    ],
+    "v2": []
+   },
+   {
+    "name": "ChatGPT-4/ChatGPT4.msi",
+    "cairn": [
+     "T1_AI_Brand_PE_Resource",
+     "T1_LLM_API_Key_Hardcoded",
+     "T1_Prompt_Residue"
+    ],
+    "v2": []
+   }
+  ]
+ },
+ "eeff7b96019a65fa4518da67a4bc39e496d3c6f7a327081775140ac8a1ca5b97": {
+  "file": "eeff7b96019a65fa4518da67a4bc39e496d3c6f7a327081775140ac8a1ca5b97.exe",
+  "signature": null,
+  "tags": [
+   "Beretta",
+   "Clipper",
+   "exe",
+   "MCP",
+   "MIOU",
+   "stealer"
+  ],
+  "n_targets": 6,
+  "targets": []
+ },
+ "ef87beff7c3ea175fd07c35e616a6a0ce3247c3db26a1b3e220ea95ff249a252": {
+  "file": "ef87beff7c3ea175fd07c35e616a6a0ce3247c3db26a1b3e220ea95ff249a252.msi",
+  "signature": null,
+  "tags": [
+   "GPT",
+   "msi"
+  ],
+  "n_targets": 35,
+  "targets": [
+   {
+    "name": "ef87beff7c3ea175fd07c35e616a6a0ce3247c3db26a1b3e220ea95ff249a252.msi",
+    "cairn": [
+     "T1_LLM_API_Key_Hardcoded"
+    ],
+    "v2": []
+   },
+   {
+    "name": "_8FBDABD546BBED09E82D6297AAD21501",
+    "cairn": [
+     "T1_LLM_API_Key_Hardcoded"
+    ],
+    "v2": []
+   }
+  ]
+ },
+ "f104ef04c4b9982a994defa933eace1e2b80c13f4c69361268c8137db064e706": {
+  "file": "f104ef04c4b9982a994defa933eace1e2b80c13f4c69361268c8137db064e706.zip",
+  "signature": null,
+  "tags": [
+   "GPT",
+   "zip"
+  ],
+  "n_targets": 2,
+  "targets": [
+   {
+    "name": "f104ef04c4b9982a994defa933eace1e2b80c13f4c69361268c8137db064e706.zip",
+    "cairn": [
+     "T1_LLM_API_Key_Hardcoded"
+    ],
+    "v2": []
+   },
+   {
+    "name": "Bard AI.msi",
+    "cairn": [
+     "T1_LLM_API_Key_Hardcoded"
+    ],
+    "v2": []
+   }
+  ]
+ },
+ "f1bc851839b4594f427c77340a1e388c651ff348ff1d08113cd45c4fcb4a6c38": {
+  "file": "f1bc851839b4594f427c77340a1e388c651ff348ff1d08113cd45c4fcb4a6c38.msi",
+  "signature": null,
+  "tags": [
+   "GPT",
+   "msi"
+  ],
+  "n_targets": 64,
+  "targets": [
+   {
+    "name": "f1bc851839b4594f427c77340a1e388c651ff348ff1d08113cd45c4fcb4a6c38.msi",
+    "cairn": [
+     "T1_AI_Brand_PE_Resource",
+     "T1_LLM_API_Key_Hardcoded",
+     "T1_Prompt_Residue"
+    ],
+    "v2": []
+   },
+   {
+    "name": "[5]SummaryInformation",
+    "cairn": [
+     "T1_AI_Brand_PE_Resource"
+    ],
+    "v2": []
+   },
+   {
+    "name": "!_StringData",
+    "cairn": [
+     "T1_AI_Brand_PE_Resource",
+     "T1_Prompt_Residue"
+    ],
+    "v2": []
+   },
+   {
+    "name": "disk1.cab",
+    "cairn": [
+     "T1_LLM_API_Key_Hardcoded"
+    ],
+    "v2": []
+   }
+  ]
+ },
+ "f3dd99524ddbfb2f1e42048c7f68e683137fb2fa126ef9a0bf48dbdaa0857278": {
+  "file": "f3dd99524ddbfb2f1e42048c7f68e683137fb2fa126ef9a0bf48dbdaa0857278.py",
+  "signature": "PythonStealer",
+  "tags": [
+   "deepseek",
+   "github",
+   "py",
+   "Python",
+   "PythonStealer",
+   "script"
+  ],
+  "n_targets": 1,
+  "targets": []
+ },
+ "f6aa66875ede238c0e712e6227bff09c1fa05aa24c1eb6e5c0c9ffa92312e685": {
+  "file": "f6aa66875ede238c0e712e6227bff09c1fa05aa24c1eb6e5c0c9ffa92312e685.msi",
+  "signature": null,
+  "tags": [
+   "GPT",
+   "msi"
+  ],
+  "n_targets": 38,
+  "targets": [
+   {
+    "name": "f6aa66875ede238c0e712e6227bff09c1fa05aa24c1eb6e5c0c9ffa92312e685.msi",
+    "cairn": [
+     "T1_LLM_API_Key_Hardcoded"
+    ],
+    "v2": []
+   },
+   {
+    "name": "_C3B22496CE2664E9ECB8A670CF6D1B06",
+    "cairn": [
+     "T1_LLM_API_Key_Hardcoded"
+    ],
+    "v2": []
+   }
+  ]
+ },
+ "f6d47d223401627eb4978b7582368854d271d6446b3137dac5ce99cb46efd886": {
+  "file": "f6d47d223401627eb4978b7582368854d271d6446b3137dac5ce99cb46efd886.py",
+  "signature": "PythonStealer",
+  "tags": [
+   "deepseek",
+   "github",
+   "py",
+   "Python",
+   "PythonStealer",
+   "script"
+  ],
+  "n_targets": 1,
+  "targets": []
+ },
+ "fc4109f5dd1d30b65dd60e57dc639ac1d313bfa5241e36e61fbc4aabc1cda482": {
+  "file": "fc4109f5dd1d30b65dd60e57dc639ac1d313bfa5241e36e61fbc4aabc1cda482.elf",
+  "signature": null,
+  "tags": [
+   "elf",
+   "Garble",
+   "go",
+   "MCP",
+   "n4d",
+   "NadMesh",
+   "UPX",
+   "worm"
+  ],
+  "n_targets": 1,
+  "targets": [
+   {
+    "name": "fc4109f5dd1d30b65dd60e57dc639ac1d313bfa5241e36e61fbc4aabc1cda482.elf",
+    "cairn": [
+     "T1_Local_Model_Runtime"
+    ],
+    "v2": []
+   }
+  ]
+ }
+}

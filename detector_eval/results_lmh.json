@@ -1,0 +1,527 @@
+{
+ "detector": {
+  "rules_file": "ai_runtime_malware.yar",
+  "repo": "fouadbehtaher/llm-malware-hunter",
+  "rules_sha256": "1166cf11e418e1b76185b33a5feefe6b6e73a5901e8af80d000a730f198eac80",
+  "rule_names": [
+   "MALW_LAMEHUG_Indicators",
+   "MALW_LLM_API_And_Injection_Combo",
+   "MALW_PromptLock_Indicators",
+   "MALW_VOLTA_AUTODOXER_Indicators"
+  ]
+ },
+ "promptspy": {
+  "11f5c91d24c9d1eee16dacacfb9160e299544c1a854af92f79daf88364cea0b6": {
+   "path": "corpus/files/11f5c91d24c9d1eee16dacacfb9160e299544c1a854af92f79daf88364cea0b6.apk",
+   "size": 9034250,
+   "raw_rules": [],
+   "expanded_rules": [],
+   "package_rules": [],
+   "expanded_entries": {}
+  },
+  "468eed1131e4b562ae32ff2734d9feb37c9b8e2097df05431867279614c8502a": {
+   "path": "corpus/files/468eed1131e4b562ae32ff2734d9feb37c9b8e2097df05431867279614c8502a.apk",
+   "size": 15831131,
+   "raw_rules": [],
+   "expanded_rules": [],
+   "package_rules": [],
+   "expanded_entries": {}
+  },
+  "4ee3b09dd9a787ebbb02a637f8af192a7e91d4b7af1515d8e5c21e1233f0f1c7": {
+   "path": "corpus/files/4ee3b09dd9a787ebbb02a637f8af192a7e91d4b7af1515d8e5c21e1233f0f1c7.apk",
+   "size": 5148538,
+   "raw_rules": [],
+   "expanded_rules": [],
+   "package_rules": [],
+   "expanded_entries": {}
+  },
+  "b420b96e0d76702f51ba0e3364da881aaf766e00538059e58fec6b7676a68e6c": {
+   "path": "corpus/files/b420b96e0d76702f51ba0e3364da881aaf766e00538059e58fec6b7676a68e6c.apk",
+   "size": 9250064,
+   "raw_rules": [],
+   "expanded_rules": [],
+   "package_rules": [],
+   "expanded_entries": {}
+  },
+  "d076268a34eb62ba17aaf3cfb244998bd3a1a9a4c1ca98d21944d94da30f42a8": {
+   "path": "corpus/files/d076268a34eb62ba17aaf3cfb244998bd3a1a9a4c1ca98d21944d94da30f42a8.apk",
+   "size": 15831131,
+   "raw_rules": [],
+   "expanded_rules": [],
+   "package_rules": [],
+   "expanded_entries": {}
+  },
+  "db7a1c352c7d1ac75e0ba31b71cf4b0e3304a22b8d0d636fa80b5d5095be1e00": {
+   "path": "corpus/files/db7a1c352c7d1ac75e0ba31b71cf4b0e3304a22b8d0d636fa80b5d5095be1e00.apk",
+   "size": 11033233,
+   "raw_rules": [],
+   "expanded_rules": [],
+   "package_rules": [],
+   "expanded_entries": {}
+  }
+ },
+ "control": {
+  "n": 151,
+  "flagged": 0,
+  "per_rule": {}
+ },
+ "clean_pe": {
+  "n": 189,
+  "flagged": 0,
+  "per_rule": {}
+ },
+ "promptspy_summary": {
+  "n": 6,
+  "raw_flagged": 0,
+  "expanded_flagged": 0,
+  "package_flagged": 0
+ },
+ "paper_reference": {
+  "armA": {
+   "promptspy": 0,
+   "promptspy_n": 6,
+   "control": 0,
+   "control_any_rule": 11,
+   "control_n": 151,
+   "clean_pe": 0,
+   "clean_pe_n": 189,
+   "admissible_rules": 36,
+   "universe": 38,
+   "pe_budget": 1
+  },
+  "armB": {
+   "promptspy": 0,
+   "promptspy_n": 6,
+   "control": 0,
+   "control_n": 151,
+   "thr": 5.779588351927342
+  }
+ },
+ "self_test": {
+  "mimics": {
+   "lamehug_mimic.txt": [
+    "MALW_LAMEHUG_Indicators"
+   ],
+   "promptlock_mimic.txt": [
+    "MALW_PromptLock_Indicators"
+   ],
+   "volta_mimic.py": [
+    "MALW_LLM_API_And_Injection_Combo",
+    "MALW_VOLTA_AUTODOXER_Indicators"
+   ]
+  },
+  "benign": {
+   "backup_script.ps1": [],
+   "gmail_checker.py": [],
+   "hello.go": [],
+   "openai_client.py": [],
+   "prompt_notes.txt": []
+  }
+ },
+ "all_ai": {
+  "09bf891b7b35b2081d3ebca8de715da07a70151227ab55aec1da26eb769c006f": {
+   "family": "PromptLock",
+   "raw_rules": [],
+   "expanded_rules": [],
+   "package_rules": []
+  },
+  "11f5c91d24c9d1eee16dacacfb9160e299544c1a854af92f79daf88364cea0b6": {
+   "family": "PromptSpy",
+   "raw_rules": [],
+   "expanded_rules": [],
+   "package_rules": []
+  },
+  "1458b6dc98a878f237bfb3c3f354ea6e12d76e340cefe55d6a1c9c7eb64c9aee": {
+   "family": "PromptLock",
+   "raw_rules": [],
+   "expanded_rules": [],
+   "package_rules": []
+  },
+  "1612ab799df51a7f1169d3f47ea129356b42c8ad81286d05b0256f80c17d4089": {
+   "family": "PromptLock",
+   "raw_rules": [],
+   "expanded_rules": [],
+   "package_rules": []
+  },
+  "23ecba0be777d9b7a5683d0939d9ae17c4427c46e51ff959e91785d83c60efd1": {
+   "family": "zgRAT",
+   "raw_rules": [],
+   "expanded_rules": [],
+   "package_rules": []
+  },
+  "250d4fa37488af9b025333fa17705573d721467b203765bc360890b4f5a90cd7": {
+   "family": "CLOSEDQUORUM",
+   "raw_rules": [
+    "MALW_LLM_API_And_Injection_Combo",
+    "MALW_PromptLock_Indicators"
+   ],
+   "expanded_rules": [],
+   "package_rules": [
+    "MALW_LLM_API_And_Injection_Combo",
+    "MALW_PromptLock_Indicators"
+   ]
+  },
+  "2755e1ec1e4c3c0cd94ebe43bd66391f05282b6020b2177ee3b939fdd33216f6": {
+   "family": "PromptLock",
+   "raw_rules": [],
+   "expanded_rules": [],
+   "package_rules": []
+  },
+  "39a5d10c83bcf30e0d187be60db8792d589d3e8ca4bda2754660914032be744b": {
+   "family": "NetSupport",
+   "raw_rules": [],
+   "expanded_rules": [],
+   "package_rules": []
+  },
+  "468eed1131e4b562ae32ff2734d9feb37c9b8e2097df05431867279614c8502a": {
+   "family": "PromptSpy",
+   "raw_rules": [],
+   "expanded_rules": [],
+   "package_rules": []
+  },
+  "4ee3b09dd9a787ebbb02a637f8af192a7e91d4b7af1515d8e5c21e1233f0f1c7": {
+   "family": "PromptSpy",
+   "raw_rules": [],
+   "expanded_rules": [],
+   "package_rules": []
+  },
+  "5191cf625dfc209a347f137b50aea199e82040fd5ee9086fb3e2de73c133f3cb": {
+   "family": "CLOSEDQUORUM",
+   "raw_rules": [],
+   "expanded_rules": [],
+   "package_rules": []
+  },
+  "67bfeff206d078ea46106d590dfe1aedf62656f82c49b18478d4bc74a1bb335c": {
+   "family": "tagged",
+   "raw_rules": [],
+   "expanded_rules": [],
+   "package_rules": []
+  },
+  "7bbb06479a2e554e450beb2875ea19237068aa1055a4d56215f4e9a2317f8ce6": {
+   "family": "PromptLock",
+   "raw_rules": [],
+   "expanded_rules": [],
+   "package_rules": []
+  },
+  "7ff6182372551125a2434591a6760b253f2480bce0198f80809deb98b56a6339": {
+   "family": "tagged",
+   "raw_rules": [],
+   "expanded_rules": [],
+   "package_rules": []
+  },
+  "9b93951c9ace3818aa1fdd593d7c7be2a23a1fd5647dc1906f6ab57b90d76493": {
+   "family": "tagged",
+   "raw_rules": [],
+   "expanded_rules": [],
+   "package_rules": []
+  },
+  "b420b96e0d76702f51ba0e3364da881aaf766e00538059e58fec6b7676a68e6c": {
+   "family": "PromptSpy",
+   "raw_rules": [],
+   "expanded_rules": [],
+   "package_rules": []
+  },
+  "b43e7d481c4fdc9217e17908f3a4efa351a1dab867ca902883205fe7d1aab5e7": {
+   "family": "PromptLock",
+   "raw_rules": [],
+   "expanded_rules": [],
+   "package_rules": []
+  },
+  "c13cea04f598e2b0c248d603a6e31bd13aabb64d8149c1b6a77b64e0b983a86f": {
+   "family": "CLOSEDQUORUM",
+   "raw_rules": [],
+   "expanded_rules": [],
+   "package_rules": []
+  },
+  "c4dc171f2513fcaf9d5ecc815a94aee4063b213ab380f80bd3ac422dee5205a7": {
+   "family": "CLOSEDQUORUM",
+   "raw_rules": [
+    "MALW_LLM_API_And_Injection_Combo",
+    "MALW_PromptLock_Indicators"
+   ],
+   "expanded_rules": [],
+   "package_rules": [
+    "MALW_LLM_API_And_Injection_Combo",
+    "MALW_PromptLock_Indicators"
+   ]
+  },
+  "d076268a34eb62ba17aaf3cfb244998bd3a1a9a4c1ca98d21944d94da30f42a8": {
+   "family": "PromptSpy",
+   "raw_rules": [],
+   "expanded_rules": [],
+   "package_rules": []
+  },
+  "db7a1c352c7d1ac75e0ba31b71cf4b0e3304a22b8d0d636fa80b5d5095be1e00": {
+   "family": "PromptSpy",
+   "raw_rules": [],
+   "expanded_rules": [],
+   "package_rules": []
+  },
+  "e24fe0dd0bf8d3943d9c4282f172746af6b0787539b371e6626bdb86605ccd70": {
+   "family": "PromptLock",
+   "raw_rules": [],
+   "expanded_rules": [],
+   "package_rules": []
+  },
+  "ec836e7293b021497cb065a6e5410442402c8d13074beac81629f31dd8e15290": {
+   "family": "tagged",
+   "raw_rules": [],
+   "expanded_rules": [],
+   "package_rules": []
+  },
+  "eddbd0ecf7195d38fefae5b9d393abfa79e6f3f94bde19308ecef130a05a42e5": {
+   "family": "CLOSEDQUORUM",
+   "raw_rules": [],
+   "expanded_rules": [],
+   "package_rules": []
+  },
+  "f57cdd4806657478e1ead64234c2f6d038893d9be4c513f4d3624963b8a9e24c": {
+   "family": "tagged",
+   "raw_rules": [],
+   "expanded_rules": [],
+   "package_rules": []
+  },
+  "f5f1f8c3e7b883793800ab6ccf21b3e60bd0730f300b4595fe74a33adc17a63c": {
+   "family": "CLOSEDQUORUM",
+   "raw_rules": [],
+   "expanded_rules": [],
+   "package_rules": []
+  },
+  "f64dbd93cb5032a2c89cfaf324340349ba4bd4b0aeb0325d4786874667100260": {
+   "family": "tagged",
+   "raw_rules": [],
+   "expanded_rules": [],
+   "package_rules": []
+  }
+ },
+ "string_presence": {
+  "MALW_VOLTA_AUTODOXER_Indicators::api.openai.com": {
+   "promptspy": 0,
+   "ai_other": 0,
+   "control": 0,
+   "clean_pe": 0
+  },
+  "MALW_VOLTA_AUTODOXER_Indicators::chat/completions": {
+   "promptspy": 0,
+   "ai_other": 9,
+   "control": 0,
+   "clean_pe": 0
+  },
+  "MALW_VOLTA_AUTODOXER_Indicators::imap.gmail.com": {
+   "promptspy": 0,
+   "ai_other": 0,
+   "control": 0,
+   "clean_pe": 0
+  },
+  "MALW_VOLTA_AUTODOXER_Indicators::smtp.gmail.com": {
+   "promptspy": 0,
+   "ai_other": 0,
+   "control": 0,
+   "clean_pe": 0
+  },
+  "MALW_VOLTA_AUTODOXER_Indicators::gmail.googleapis.com": {
+   "promptspy": 0,
+   "ai_other": 0,
+   "control": 0,
+   "clean_pe": 0
+  },
+  "MALW_VOLTA_AUTODOXER_Indicators::forensic": {
+   "promptspy": 0,
+   "ai_other": 0,
+   "control": 0,
+   "clean_pe": 2
+  },
+  "MALW_VOLTA_AUTODOXER_Indicators::analyze this": {
+   "promptspy": 0,
+   "ai_other": 0,
+   "control": 0,
+   "clean_pe": 0
+  },
+  "MALW_VOLTA_AUTODOXER_Indicators::incident response": {
+   "promptspy": 0,
+   "ai_other": 0,
+   "control": 0,
+   "clean_pe": 0
+  },
+  "MALW_PromptLock_Indicators::api.openai.com": {
+   "promptspy": 0,
+   "ai_other": 0,
+   "control": 0,
+   "clean_pe": 0
+  },
+  "MALW_PromptLock_Indicators::api.deepseek.com": {
+   "promptspy": 0,
+   "ai_other": 2,
+   "control": 0,
+   "clean_pe": 0
+  },
+  "MALW_PromptLock_Indicators::ollama": {
+   "promptspy": 0,
+   "ai_other": 7,
+   "control": 0,
+   "clean_pe": 0
+  },
+  "MALW_PromptLock_Indicators::gpt-4": {
+   "promptspy": 0,
+   "ai_other": 0,
+   "control": 0,
+   "clean_pe": 0
+  },
+  "MALW_PromptLock_Indicators::powershell": {
+   "promptspy": 0,
+   "ai_other": 7,
+   "control": 1,
+   "clean_pe": 0
+  },
+  "MALW_PromptLock_Indicators::-enc ": {
+   "promptspy": 0,
+   "ai_other": 1,
+   "control": 0,
+   "clean_pe": 0
+  },
+  "MALW_PromptLock_Indicators::IEX": {
+   "promptspy": 5,
+   "ai_other": 11,
+   "control": 48,
+   "clean_pe": 6
+  },
+  "MALW_PromptLock_Indicators::Invoke-Expression": {
+   "promptspy": 0,
+   "ai_other": 0,
+   "control": 0,
+   "clean_pe": 0
+  },
+  "MALW_PromptLock_Indicators::luaopen_": {
+   "promptspy": 0,
+   "ai_other": 0,
+   "control": 0,
+   "clean_pe": 0
+  },
+  "MALW_PromptLock_Indicators::generate": {
+   "promptspy": 6,
+   "ai_other": 16,
+   "control": 105,
+   "clean_pe": 26
+  },
+  "MALW_PromptLock_Indicators::step by step": {
+   "promptspy": 0,
+   "ai_other": 0,
+   "control": 0,
+   "clean_pe": 0
+  },
+  "MALW_LAMEHUG_Indicators::huggingface.co": {
+   "promptspy": 0,
+   "ai_other": 0,
+   "control": 0,
+   "clean_pe": 0
+  },
+  "MALW_LAMEHUG_Indicators::api-inference.huggingface.co": {
+   "promptspy": 0,
+   "ai_other": 0,
+   "control": 0,
+   "clean_pe": 0
+  },
+  "MALW_LAMEHUG_Indicators::hf_inference": {
+   "promptspy": 0,
+   "ai_other": 0,
+   "control": 0,
+   "clean_pe": 0
+  },
+  "MALW_LAMEHUG_Indicators::cmd.exe": {
+   "promptspy": 0,
+   "ai_other": 12,
+   "control": 3,
+   "clean_pe": 0
+  },
+  "MALW_LAMEHUG_Indicators::/c ": {
+   "promptspy": 0,
+   "ai_other": 8,
+   "control": 13,
+   "clean_pe": 5
+  },
+  "MALW_LAMEHUG_Indicators::subprocess": {
+   "promptspy": 0,
+   "ai_other": 1,
+   "control": 1,
+   "clean_pe": 1
+  },
+  "MALW_LAMEHUG_Indicators::os.system": {
+   "promptspy": 6,
+   "ai_other": 2,
+   "control": 1,
+   "clean_pe": 1
+  },
+  "MALW_LAMEHUG_Indicators::systeminfo": {
+   "promptspy": 4,
+   "ai_other": 11,
+   "control": 73,
+   "clean_pe": 83
+  },
+  "MALW_LAMEHUG_Indicators::reconnaissance": {
+   "promptspy": 0,
+   "ai_other": 1,
+   "control": 0,
+   "clean_pe": 0
+  },
+  "MALW_LLM_API_And_Injection_Combo::api.openai.com/v1/chat/completions": {
+   "promptspy": 0,
+   "ai_other": 0,
+   "control": 0,
+   "clean_pe": 0
+  },
+  "MALW_LLM_API_And_Injection_Combo::generativelanguage.googleapis.com": {
+   "promptspy": 1,
+   "ai_other": 2,
+   "control": 0,
+   "clean_pe": 0
+  },
+  "MALW_LLM_API_And_Injection_Combo::api.anthropic.com/v1/messages": {
+   "promptspy": 0,
+   "ai_other": 0,
+   "control": 0,
+   "clean_pe": 0
+  },
+  "MALW_LLM_API_And_Injection_Combo::api.deepseek.com/chat/completions": {
+   "promptspy": 0,
+   "ai_other": 0,
+   "control": 0,
+   "clean_pe": 0
+  },
+  "MALW_LLM_API_And_Injection_Combo::openrouter.ai/api/v1/chat/completions": {
+   "promptspy": 0,
+   "ai_other": 2,
+   "control": 0,
+   "clean_pe": 0
+  },
+  "MALW_LLM_API_And_Injection_Combo::VirtualAlloc": {
+   "promptspy": 0,
+   "ai_other": 10,
+   "control": 28,
+   "clean_pe": 42
+  },
+  "MALW_LLM_API_And_Injection_Combo::WriteProcessMemory": {
+   "promptspy": 0,
+   "ai_other": 2,
+   "control": 4,
+   "clean_pe": 6
+  },
+  "MALW_LLM_API_And_Injection_Combo::CreateRemoteThread": {
+   "promptspy": 0,
+   "ai_other": 0,
+   "control": 1,
+   "clean_pe": 4
+  },
+  "MALW_LLM_API_And_Injection_Combo::NtUnmapViewOfSection": {
+   "promptspy": 0,
+   "ai_other": 0,
+   "control": 1,
+   "clean_pe": 0
+  },
+  "MALW_LLM_API_And_Injection_Combo::QueueUserAPC": {
+   "promptspy": 0,
+   "ai_other": 1,
+   "control": 0,
+   "clean_pe": 5
+  }
+ }
+}
